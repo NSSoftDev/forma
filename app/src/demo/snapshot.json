@@ -1,0 +1,9256 @@
+{
+ "activity": [
+  {
+   "date": "2026-07-20",
+   "exercise_min": 68,
+   "move_kcal": 903,
+   "resting_hr": 64,
+   "sleep_min": 439,
+   "steps": 7687,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-07-21",
+   "exercise_min": 68,
+   "move_kcal": 848,
+   "resting_hr": 74,
+   "sleep_min": 475,
+   "steps": 13138,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-07-22",
+   "exercise_min": 75,
+   "move_kcal": 818,
+   "resting_hr": 65,
+   "sleep_min": 477,
+   "steps": 14390,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-07-23",
+   "exercise_min": 90,
+   "move_kcal": 838,
+   "resting_hr": 66,
+   "sleep_min": 421,
+   "steps": 11006,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-07-24",
+   "exercise_min": 64,
+   "move_kcal": 684,
+   "resting_hr": 69,
+   "sleep_min": 465,
+   "steps": 9780,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-07-25",
+   "exercise_min": 32,
+   "move_kcal": 687,
+   "resting_hr": 72,
+   "sleep_min": 469,
+   "steps": 9504,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-07-26",
+   "exercise_min": 56,
+   "move_kcal": 844,
+   "resting_hr": 67,
+   "sleep_min": 418,
+   "steps": 10163,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-07-27",
+   "exercise_min": 85,
+   "move_kcal": 699,
+   "resting_hr": 73,
+   "sleep_min": 496,
+   "steps": 12943,
+   "water_ml": 2700
+  },
+  {
+   "date": "2026-07-28",
+   "exercise_min": 62,
+   "move_kcal": 779,
+   "resting_hr": 74,
+   "sleep_min": 424,
+   "steps": 12287,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-07-29",
+   "exercise_min": 70,
+   "move_kcal": 898,
+   "resting_hr": 71,
+   "sleep_min": 478,
+   "steps": 7405,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-07-30",
+   "exercise_min": 56,
+   "move_kcal": 706,
+   "resting_hr": 72,
+   "sleep_min": 451,
+   "steps": 11479,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-07-31",
+   "exercise_min": 49,
+   "move_kcal": 681,
+   "resting_hr": 63,
+   "sleep_min": 420,
+   "steps": 11212,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-08-01",
+   "exercise_min": 34,
+   "move_kcal": 689,
+   "resting_hr": 67,
+   "sleep_min": 499,
+   "steps": 7756,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-08-02",
+   "exercise_min": 95,
+   "move_kcal": 719,
+   "resting_hr": 73,
+   "sleep_min": 422,
+   "steps": 8657,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-08-03",
+   "exercise_min": 56,
+   "move_kcal": 760,
+   "resting_hr": 70,
+   "sleep_min": 430,
+   "steps": 9484,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-08-04",
+   "exercise_min": 33,
+   "move_kcal": 488,
+   "resting_hr": 73,
+   "sleep_min": 497,
+   "steps": 9113,
+   "water_ml": 2100
+  },
+  {
+   "date": "2026-08-05",
+   "exercise_min": 44,
+   "move_kcal": 514,
+   "resting_hr": 64,
+   "sleep_min": 493,
+   "steps": 12587,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-08-06",
+   "exercise_min": 89,
+   "move_kcal": 628,
+   "resting_hr": 73,
+   "sleep_min": 466,
+   "steps": 11722,
+   "water_ml": 2100
+  },
+  {
+   "date": "2026-08-07",
+   "exercise_min": 25,
+   "move_kcal": 563,
+   "resting_hr": 70,
+   "sleep_min": 500,
+   "steps": 7052,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-08-08",
+   "exercise_min": 69,
+   "move_kcal": 496,
+   "resting_hr": 68,
+   "sleep_min": 416,
+   "steps": 14445,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-08-09",
+   "exercise_min": 85,
+   "move_kcal": 842,
+   "resting_hr": 61,
+   "sleep_min": 424,
+   "steps": 10882,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-08-10",
+   "exercise_min": 59,
+   "move_kcal": 946,
+   "resting_hr": 73,
+   "sleep_min": 411,
+   "steps": 9430,
+   "water_ml": 2100
+  },
+  {
+   "date": "2026-08-11",
+   "exercise_min": 68,
+   "move_kcal": 913,
+   "resting_hr": 66,
+   "sleep_min": 434,
+   "steps": 11527,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-08-12",
+   "exercise_min": 84,
+   "move_kcal": 806,
+   "resting_hr": 63,
+   "sleep_min": 493,
+   "steps": 11860,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-08-13",
+   "exercise_min": 64,
+   "move_kcal": 956,
+   "resting_hr": 61,
+   "sleep_min": 431,
+   "steps": 9848,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-08-14",
+   "exercise_min": 27,
+   "move_kcal": 665,
+   "resting_hr": 70,
+   "sleep_min": 413,
+   "steps": 7595,
+   "water_ml": 2100
+  },
+  {
+   "date": "2026-08-15",
+   "exercise_min": 46,
+   "move_kcal": 665,
+   "resting_hr": 67,
+   "sleep_min": 411,
+   "steps": 12754,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-08-16",
+   "exercise_min": 68,
+   "move_kcal": 690,
+   "resting_hr": 71,
+   "sleep_min": 451,
+   "steps": 7029,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-08-17",
+   "exercise_min": 87,
+   "move_kcal": 958,
+   "resting_hr": 67,
+   "sleep_min": 447,
+   "steps": 12896,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-08-18",
+   "exercise_min": 69,
+   "move_kcal": 735,
+   "resting_hr": 68,
+   "sleep_min": 418,
+   "steps": 14471,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-08-19",
+   "exercise_min": 72,
+   "move_kcal": 872,
+   "resting_hr": 62,
+   "sleep_min": 428,
+   "steps": 8903,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-08-20",
+   "exercise_min": 80,
+   "move_kcal": 907,
+   "resting_hr": 72,
+   "sleep_min": 483,
+   "steps": 11602,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-08-21",
+   "exercise_min": 46,
+   "move_kcal": 570,
+   "resting_hr": 72,
+   "sleep_min": 483,
+   "steps": 7667,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-08-22",
+   "exercise_min": 33,
+   "move_kcal": 597,
+   "resting_hr": 61,
+   "sleep_min": 435,
+   "steps": 8207,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-08-23",
+   "exercise_min": 70,
+   "move_kcal": 790,
+   "resting_hr": 61,
+   "sleep_min": 438,
+   "steps": 10026,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-08-24",
+   "exercise_min": 66,
+   "move_kcal": 917,
+   "resting_hr": 63,
+   "sleep_min": 437,
+   "steps": 9844,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-08-25",
+   "exercise_min": 60,
+   "move_kcal": 807,
+   "resting_hr": 73,
+   "sleep_min": 433,
+   "steps": 10643,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-08-26",
+   "exercise_min": 54,
+   "move_kcal": 631,
+   "resting_hr": 67,
+   "sleep_min": 430,
+   "steps": 13668,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-08-27",
+   "exercise_min": 67,
+   "move_kcal": 859,
+   "resting_hr": 63,
+   "sleep_min": 483,
+   "steps": 11394,
+   "water_ml": 3000
+  },
+  {
+   "date": "2026-08-28",
+   "exercise_min": 46,
+   "move_kcal": 472,
+   "resting_hr": 68,
+   "sleep_min": 477,
+   "steps": 7733,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-08-29",
+   "exercise_min": 29,
+   "move_kcal": 564,
+   "resting_hr": 61,
+   "sleep_min": 451,
+   "steps": 9397,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-08-30",
+   "exercise_min": 55,
+   "move_kcal": 812,
+   "resting_hr": 60,
+   "sleep_min": 425,
+   "steps": 7977,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-08-31",
+   "exercise_min": 92,
+   "move_kcal": 728,
+   "resting_hr": 60,
+   "sleep_min": 448,
+   "steps": 7254,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-01",
+   "exercise_min": 45,
+   "move_kcal": 523,
+   "resting_hr": 64,
+   "sleep_min": 458,
+   "steps": 13481,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-09-02",
+   "exercise_min": 61,
+   "move_kcal": 904,
+   "resting_hr": 68,
+   "sleep_min": 412,
+   "steps": 13954,
+   "water_ml": 2100
+  },
+  {
+   "date": "2026-09-03",
+   "exercise_min": 68,
+   "move_kcal": 941,
+   "resting_hr": 65,
+   "sleep_min": 452,
+   "steps": 13063,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-04",
+   "exercise_min": 22,
+   "move_kcal": 621,
+   "resting_hr": 63,
+   "sleep_min": 473,
+   "steps": 11229,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-09-05",
+   "exercise_min": 40,
+   "move_kcal": 427,
+   "resting_hr": 65,
+   "sleep_min": 494,
+   "steps": 8719,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-09-06",
+   "exercise_min": 66,
+   "move_kcal": 917,
+   "resting_hr": 71,
+   "sleep_min": 465,
+   "steps": 7088,
+   "water_ml": 2700
+  },
+  {
+   "date": "2026-09-07",
+   "exercise_min": 62,
+   "move_kcal": 914,
+   "resting_hr": 66,
+   "sleep_min": 450,
+   "steps": 11037,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-08",
+   "exercise_min": 80,
+   "move_kcal": 759,
+   "resting_hr": 70,
+   "sleep_min": 443,
+   "steps": 12526,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-09-09",
+   "exercise_min": 40,
+   "move_kcal": 430,
+   "resting_hr": 65,
+   "sleep_min": 491,
+   "steps": 10408,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-10",
+   "exercise_min": 88,
+   "move_kcal": 932,
+   "resting_hr": 64,
+   "sleep_min": 442,
+   "steps": 12543,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-09-11",
+   "exercise_min": 63,
+   "move_kcal": 641,
+   "resting_hr": 67,
+   "sleep_min": 500,
+   "steps": 10069,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-09-12",
+   "exercise_min": 28,
+   "move_kcal": 613,
+   "resting_hr": 63,
+   "sleep_min": 419,
+   "steps": 7425,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-13",
+   "exercise_min": 71,
+   "move_kcal": 932,
+   "resting_hr": 71,
+   "sleep_min": 445,
+   "steps": 11594,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-09-14",
+   "exercise_min": 62,
+   "move_kcal": 976,
+   "resting_hr": 62,
+   "sleep_min": 498,
+   "steps": 12675,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-09-15",
+   "exercise_min": 86,
+   "move_kcal": 929,
+   "resting_hr": 72,
+   "sleep_min": 439,
+   "steps": 8644,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-16",
+   "exercise_min": 74,
+   "move_kcal": 851,
+   "resting_hr": 63,
+   "sleep_min": 483,
+   "steps": 10053,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-09-17",
+   "exercise_min": 80,
+   "move_kcal": 972,
+   "resting_hr": 67,
+   "sleep_min": 472,
+   "steps": 7318,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-09-18",
+   "exercise_min": 44,
+   "move_kcal": 491,
+   "resting_hr": 59,
+   "sleep_min": 474,
+   "steps": 10392,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-09-19",
+   "exercise_min": 70,
+   "move_kcal": 592,
+   "resting_hr": 71,
+   "sleep_min": 413,
+   "steps": 13578,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-09-20",
+   "exercise_min": 84,
+   "move_kcal": 637,
+   "resting_hr": 59,
+   "sleep_min": 481,
+   "steps": 11492,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-09-21",
+   "exercise_min": 95,
+   "move_kcal": 683,
+   "resting_hr": 69,
+   "sleep_min": 429,
+   "steps": 7657,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-09-22",
+   "exercise_min": 79,
+   "move_kcal": 790,
+   "resting_hr": 66,
+   "sleep_min": 492,
+   "steps": 10630,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-09-23",
+   "exercise_min": 41,
+   "move_kcal": 602,
+   "resting_hr": 69,
+   "sleep_min": 486,
+   "steps": 14202,
+   "water_ml": 3000
+  },
+  {
+   "date": "2026-09-24",
+   "exercise_min": 86,
+   "move_kcal": 908,
+   "resting_hr": 61,
+   "sleep_min": 500,
+   "steps": 9398,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-09-25",
+   "exercise_min": 67,
+   "move_kcal": 588,
+   "resting_hr": 61,
+   "sleep_min": 499,
+   "steps": 9258,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-09-26",
+   "exercise_min": 56,
+   "move_kcal": 428,
+   "resting_hr": 67,
+   "sleep_min": 414,
+   "steps": 12647,
+   "water_ml": 3000
+  },
+  {
+   "date": "2026-09-27",
+   "exercise_min": 84,
+   "move_kcal": 739,
+   "resting_hr": 70,
+   "sleep_min": 450,
+   "steps": 9703,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-09-28",
+   "exercise_min": 75,
+   "move_kcal": 863,
+   "resting_hr": 69,
+   "sleep_min": 476,
+   "steps": 13440,
+   "water_ml": 2700
+  },
+  {
+   "date": "2026-09-29",
+   "exercise_min": 29,
+   "move_kcal": 666,
+   "resting_hr": 60,
+   "sleep_min": 493,
+   "steps": 11218,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-09-30",
+   "exercise_min": 92,
+   "move_kcal": 741,
+   "resting_hr": 63,
+   "sleep_min": 439,
+   "steps": 10594,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-10-01",
+   "exercise_min": 94,
+   "move_kcal": 766,
+   "resting_hr": 68,
+   "sleep_min": 437,
+   "steps": 8567,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-10-02",
+   "exercise_min": 45,
+   "move_kcal": 670,
+   "resting_hr": 64,
+   "sleep_min": 463,
+   "steps": 10160,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-10-03",
+   "exercise_min": 30,
+   "move_kcal": 448,
+   "resting_hr": 65,
+   "sleep_min": 491,
+   "steps": 13219,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-04",
+   "exercise_min": 82,
+   "move_kcal": 904,
+   "resting_hr": 68,
+   "sleep_min": 496,
+   "steps": 8703,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-10-05",
+   "exercise_min": 74,
+   "move_kcal": 722,
+   "resting_hr": 66,
+   "sleep_min": 410,
+   "steps": 11525,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-10-06",
+   "exercise_min": 70,
+   "move_kcal": 572,
+   "resting_hr": 62,
+   "sleep_min": 482,
+   "steps": 14440,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-10-07",
+   "exercise_min": 33,
+   "move_kcal": 626,
+   "resting_hr": 61,
+   "sleep_min": 454,
+   "steps": 14395,
+   "water_ml": 2600
+  },
+  {
+   "date": "2026-10-08",
+   "exercise_min": 93,
+   "move_kcal": 739,
+   "resting_hr": 63,
+   "sleep_min": 474,
+   "steps": 7839,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-10-09",
+   "exercise_min": 30,
+   "move_kcal": 395,
+   "resting_hr": 63,
+   "sleep_min": 496,
+   "steps": 10417,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-10",
+   "exercise_min": 35,
+   "move_kcal": 469,
+   "resting_hr": 67,
+   "sleep_min": 411,
+   "steps": 12324,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-10-11",
+   "exercise_min": 70,
+   "move_kcal": 966,
+   "resting_hr": 70,
+   "sleep_min": 448,
+   "steps": 14059,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-10-12",
+   "exercise_min": 62,
+   "move_kcal": 972,
+   "resting_hr": 59,
+   "sleep_min": 484,
+   "steps": 14082,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-10-13",
+   "exercise_min": 70,
+   "move_kcal": 450,
+   "resting_hr": 68,
+   "sleep_min": 478,
+   "steps": 13034,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-14",
+   "exercise_min": 64,
+   "move_kcal": 479,
+   "resting_hr": 70,
+   "sleep_min": 482,
+   "steps": 10512,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-10-15",
+   "exercise_min": 84,
+   "move_kcal": 661,
+   "resting_hr": 70,
+   "sleep_min": 476,
+   "steps": 12715,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-10-16",
+   "exercise_min": 67,
+   "move_kcal": 429,
+   "resting_hr": 60,
+   "sleep_min": 417,
+   "steps": 13404,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-10-17",
+   "exercise_min": 38,
+   "move_kcal": 387,
+   "resting_hr": 66,
+   "sleep_min": 414,
+   "steps": 8383,
+   "water_ml": 2700
+  },
+  {
+   "date": "2026-10-18",
+   "exercise_min": 82,
+   "move_kcal": 637,
+   "resting_hr": 61,
+   "sleep_min": 437,
+   "steps": 13990,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-19",
+   "exercise_min": 88,
+   "move_kcal": 684,
+   "resting_hr": 63,
+   "sleep_min": 469,
+   "steps": 12077,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-20",
+   "exercise_min": 94,
+   "move_kcal": 945,
+   "resting_hr": 69,
+   "sleep_min": 411,
+   "steps": 12784,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-10-21",
+   "exercise_min": 75,
+   "move_kcal": 707,
+   "resting_hr": 70,
+   "sleep_min": 452,
+   "steps": 7162,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-10-22",
+   "exercise_min": 94,
+   "move_kcal": 877,
+   "resting_hr": 63,
+   "sleep_min": 424,
+   "steps": 8331,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-10-23",
+   "exercise_min": 46,
+   "move_kcal": 624,
+   "resting_hr": 60,
+   "sleep_min": 458,
+   "steps": 12456,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-10-24",
+   "exercise_min": 53,
+   "move_kcal": 415,
+   "resting_hr": 63,
+   "sleep_min": 412,
+   "steps": 9950,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-10-25",
+   "exercise_min": 94,
+   "move_kcal": 900,
+   "resting_hr": 57,
+   "sleep_min": 458,
+   "steps": 14430,
+   "water_ml": 2700
+  },
+  {
+   "date": "2026-10-26",
+   "exercise_min": 88,
+   "move_kcal": 918,
+   "resting_hr": 62,
+   "sleep_min": 473,
+   "steps": 11183,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-10-27",
+   "exercise_min": 61,
+   "move_kcal": 756,
+   "resting_hr": 65,
+   "sleep_min": 442,
+   "steps": 10046,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-10-28",
+   "exercise_min": 64,
+   "move_kcal": 813,
+   "resting_hr": 65,
+   "sleep_min": 468,
+   "steps": 11203,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-10-29",
+   "exercise_min": 79,
+   "move_kcal": 905,
+   "resting_hr": 67,
+   "sleep_min": 463,
+   "steps": 9415,
+   "water_ml": 2500
+  },
+  {
+   "date": "2026-10-30",
+   "exercise_min": 56,
+   "move_kcal": 572,
+   "resting_hr": 64,
+   "sleep_min": 445,
+   "steps": 8833,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-10-31",
+   "exercise_min": 64,
+   "move_kcal": 723,
+   "resting_hr": 63,
+   "sleep_min": 437,
+   "steps": 10945,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-11-01",
+   "exercise_min": 62,
+   "move_kcal": 943,
+   "resting_hr": 68,
+   "sleep_min": 416,
+   "steps": 11483,
+   "water_ml": 2400
+  },
+  {
+   "date": "2026-11-02",
+   "exercise_min": 61,
+   "move_kcal": 850,
+   "resting_hr": 57,
+   "sleep_min": 418,
+   "steps": 13040,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-11-03",
+   "exercise_min": 68,
+   "move_kcal": 597,
+   "resting_hr": 67,
+   "sleep_min": 431,
+   "steps": 13932,
+   "water_ml": 2900
+  },
+  {
+   "date": "2026-11-04",
+   "exercise_min": 59,
+   "move_kcal": 784,
+   "resting_hr": 58,
+   "sleep_min": 480,
+   "steps": 7155,
+   "water_ml": 2000
+  },
+  {
+   "date": "2026-11-05",
+   "exercise_min": 71,
+   "move_kcal": 783,
+   "resting_hr": 61,
+   "sleep_min": 479,
+   "steps": 13278,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-11-06",
+   "exercise_min": 67,
+   "move_kcal": 597,
+   "resting_hr": 63,
+   "sleep_min": 451,
+   "steps": 9926,
+   "water_ml": 1900
+  },
+  {
+   "date": "2026-11-07",
+   "exercise_min": 73,
+   "move_kcal": 650,
+   "resting_hr": 62,
+   "sleep_min": 417,
+   "steps": 11074,
+   "water_ml": 2800
+  },
+  {
+   "date": "2026-11-08",
+   "exercise_min": 60,
+   "move_kcal": 839,
+   "resting_hr": 60,
+   "sleep_min": 455,
+   "steps": 8529,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-11-09",
+   "exercise_min": 63,
+   "move_kcal": 920,
+   "resting_hr": 65,
+   "sleep_min": 412,
+   "steps": 9082,
+   "water_ml": 2300
+  },
+  {
+   "date": "2026-11-10",
+   "exercise_min": 89,
+   "move_kcal": 946,
+   "resting_hr": 67,
+   "sleep_min": 444,
+   "steps": 12066,
+   "water_ml": 2200
+  },
+  {
+   "date": "2026-11-11",
+   "exercise_min": 64,
+   "move_kcal": 686,
+   "resting_hr": 67,
+   "sleep_min": 457,
+   "steps": 12234,
+   "water_ml": 1800
+  },
+  {
+   "date": "2026-11-12",
+   "exercise_min": 38,
+   "move_kcal": 612,
+   "resting_hr": 72,
+   "sleep_min": 444,
+   "steps": 9140,
+   "water_ml": 1600
+  }
+ ],
+ "anchor": "2026-11-12",
+ "enrollment": {
+  "program_id": 1,
+  "started_on": "2026-10-26"
+ },
+ "exercises": [
+  {
+   "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+   "equipment": "barbell",
+   "id": 1,
+   "muscle": "chest",
+   "name": "Жим лёжа",
+   "slug": "bench-press"
+  },
+  {
+   "cue": "Колени по линии носков, спина нейтральная, глубина — бедро параллельно полу.",
+   "equipment": "barbell",
+   "id": 2,
+   "muscle": "legs",
+   "name": "Присед со штангой",
+   "slug": "squat"
+  },
+  {
+   "cue": "Гриф скользит по ногам, тянешь бёдрами, а не поясницей.",
+   "equipment": "barbell",
+   "id": 3,
+   "muscle": "back_lower",
+   "name": "Становая тяга",
+   "slug": "deadlift"
+  },
+  {
+   "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+   "equipment": "barbell",
+   "id": 4,
+   "muscle": "shoulders",
+   "name": "Жим стоя",
+   "slug": "overhead-press"
+  },
+  {
+   "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+   "equipment": "barbell",
+   "id": 5,
+   "muscle": "back",
+   "name": "Тяга штанги в наклоне",
+   "slug": "barbell-row"
+  },
+  {
+   "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+   "equipment": "bodyweight",
+   "id": 6,
+   "muscle": "back",
+   "name": "Подтягивания",
+   "slug": "pull-up"
+  },
+  {
+   "cue": "Опускай рукоять к верху груди, не раскачивайся.",
+   "equipment": "machine",
+   "id": 7,
+   "muscle": "back",
+   "name": "Тяга верхнего блока",
+   "slug": "lat-pulldown"
+  },
+  {
+   "cue": "Скамья 30°, гантели сводишь над грудью без удара.",
+   "equipment": "dumbbell",
+   "id": 8,
+   "muscle": "chest",
+   "name": "Жим гантелей на наклонной",
+   "slug": "incline-db-press"
+  },
+  {
+   "cue": "Локти прижаты, без читинга корпусом.",
+   "equipment": "dumbbell",
+   "id": 9,
+   "muscle": "arms",
+   "name": "Подъём гантелей на бицепс",
+   "slug": "db-curl"
+  },
+  {
+   "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+   "equipment": "machine",
+   "id": 10,
+   "muscle": "arms",
+   "name": "Разгибания на блоке",
+   "slug": "triceps-pushdown"
+  },
+  {
+   "cue": "Локоть чуть согнут, поднимай до уровня плеч.",
+   "equipment": "dumbbell",
+   "id": 11,
+   "muscle": "shoulders",
+   "name": "Махи гантелями в стороны",
+   "slug": "lateral-raise"
+  },
+  {
+   "cue": "Отводи таз назад, колени слегка согнуты, чувствуй растяжение бицепса бедра.",
+   "equipment": "barbell",
+   "id": 12,
+   "muscle": "legs",
+   "name": "Румынская тяга",
+   "slug": "romanian-deadlift"
+  },
+  {
+   "cue": "Поясница прижата к спинке, колени не сводишь внутрь.",
+   "equipment": "machine",
+   "id": 13,
+   "muscle": "legs",
+   "name": "Жим ногами",
+   "slug": "leg-press"
+  },
+  {
+   "cue": "Шаг широкий, заднее колено почти касается пола.",
+   "equipment": "dumbbell",
+   "id": 14,
+   "muscle": "legs",
+   "name": "Выпады с гантелями",
+   "slug": "lunges"
+  },
+  {
+   "cue": "Подбородок к груди, в верхней точке пауза на секунду.",
+   "equipment": "barbell",
+   "id": 15,
+   "muscle": "glutes",
+   "name": "Ягодичный мост",
+   "slug": "hip-thrust"
+  },
+  {
+   "cue": "Без раскачки, поднимай таз, а не только ноги.",
+   "equipment": "bodyweight",
+   "id": 16,
+   "muscle": "core",
+   "name": "Подъём ног в висе",
+   "slug": "hanging-leg-raise"
+  },
+  {
+   "cue": "Поясница прижата к полу всё упражнение.",
+   "equipment": "bodyweight",
+   "id": 17,
+   "muscle": "core",
+   "name": "Мёртвый жук",
+   "slug": "dead-bug"
+  },
+  {
+   "cue": "Медленно, с дыханием, без боли.",
+   "equipment": "none",
+   "id": 18,
+   "muscle": "full",
+   "name": "Мобилизация таза 90/90",
+   "slug": "hip-mobility"
+  }
+ ],
+ "now": "2026-11-12T18:40:00",
+ "nutrition": [
+  {
+   "carbs_g": 218,
+   "date": "2026-10-14",
+   "fat_g": 68,
+   "protein_g": 163
+  },
+  {
+   "carbs_g": 257,
+   "date": "2026-10-15",
+   "fat_g": 55,
+   "protein_g": 157
+  },
+  {
+   "carbs_g": 219,
+   "date": "2026-10-16",
+   "fat_g": 68,
+   "protein_g": 164
+  },
+  {
+   "carbs_g": 268,
+   "date": "2026-10-17",
+   "fat_g": 60,
+   "protein_g": 152
+  },
+  {
+   "carbs_g": 194,
+   "date": "2026-10-18",
+   "fat_g": 58,
+   "protein_g": 125
+  },
+  {
+   "carbs_g": 237,
+   "date": "2026-10-19",
+   "fat_g": 66,
+   "protein_g": 148
+  },
+  {
+   "carbs_g": 267,
+   "date": "2026-10-20",
+   "fat_g": 60,
+   "protein_g": 134
+  },
+  {
+   "carbs_g": 259,
+   "date": "2026-10-21",
+   "fat_g": 77,
+   "protein_g": 147
+  },
+  {
+   "carbs_g": 245,
+   "date": "2026-10-22",
+   "fat_g": 64,
+   "protein_g": 137
+  },
+  {
+   "carbs_g": 231,
+   "date": "2026-10-23",
+   "fat_g": 73,
+   "protein_g": 137
+  },
+  {
+   "carbs_g": 233,
+   "date": "2026-10-24",
+   "fat_g": 61,
+   "protein_g": 153
+  },
+  {
+   "carbs_g": 239,
+   "date": "2026-10-25",
+   "fat_g": 76,
+   "protein_g": 124
+  },
+  {
+   "carbs_g": 199,
+   "date": "2026-10-26",
+   "fat_g": 77,
+   "protein_g": 144
+  },
+  {
+   "carbs_g": 191,
+   "date": "2026-10-27",
+   "fat_g": 64,
+   "protein_g": 136
+  },
+  {
+   "carbs_g": 226,
+   "date": "2026-10-28",
+   "fat_g": 63,
+   "protein_g": 131
+  },
+  {
+   "carbs_g": 257,
+   "date": "2026-10-29",
+   "fat_g": 59,
+   "protein_g": 144
+  },
+  {
+   "carbs_g": 207,
+   "date": "2026-10-30",
+   "fat_g": 58,
+   "protein_g": 129
+  },
+  {
+   "carbs_g": 228,
+   "date": "2026-10-31",
+   "fat_g": 70,
+   "protein_g": 160
+  },
+  {
+   "carbs_g": 257,
+   "date": "2026-11-01",
+   "fat_g": 61,
+   "protein_g": 144
+  },
+  {
+   "carbs_g": 226,
+   "date": "2026-11-02",
+   "fat_g": 72,
+   "protein_g": 131
+  },
+  {
+   "carbs_g": 227,
+   "date": "2026-11-03",
+   "fat_g": 58,
+   "protein_g": 136
+  },
+  {
+   "carbs_g": 234,
+   "date": "2026-11-04",
+   "fat_g": 63,
+   "protein_g": 120
+  },
+  {
+   "carbs_g": 206,
+   "date": "2026-11-05",
+   "fat_g": 66,
+   "protein_g": 157
+  },
+  {
+   "carbs_g": 269,
+   "date": "2026-11-06",
+   "fat_g": 78,
+   "protein_g": 128
+  },
+  {
+   "carbs_g": 248,
+   "date": "2026-11-07",
+   "fat_g": 62,
+   "protein_g": 160
+  },
+  {
+   "carbs_g": 265,
+   "date": "2026-11-08",
+   "fat_g": 75,
+   "protein_g": 120
+  },
+  {
+   "carbs_g": 195,
+   "date": "2026-11-09",
+   "fat_g": 59,
+   "protein_g": 154
+  },
+  {
+   "carbs_g": 243,
+   "date": "2026-11-10",
+   "fat_g": 55,
+   "protein_g": 146
+  },
+  {
+   "carbs_g": 200,
+   "date": "2026-11-11",
+   "fat_g": 59,
+   "protein_g": 137
+  },
+  {
+   "carbs_g": 180,
+   "date": "2026-11-12",
+   "fat_g": 52,
+   "protein_g": 118
+  }
+ ],
+ "programs": [
+  {
+   "color": "magenta",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [
+      {
+       "exercise_id": 2,
+       "reps": 8,
+       "rest_s": 180,
+       "sets": 4
+      },
+      {
+       "exercise_id": 12,
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 13,
+       "reps": 12,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 14,
+       "reps": 10,
+       "rest_s": 90,
+       "sets": 3
+      },
+      {
+       "exercise_id": 15,
+       "reps": 10,
+       "rest_s": 90,
+       "sets": 3
+      }
+     ],
+     "id": 1,
+     "kind": "strength",
+     "minutes": 52,
+     "offset": 0,
+     "title": "Ноги · Сила"
+    },
+    {
+     "day_index": 1,
+     "exercises": [],
+     "id": 2,
+     "kind": "hiit",
+     "minutes": 30,
+     "offset": 2,
+     "title": "Кардио · Интервалы"
+    },
+    {
+     "day_index": 2,
+     "exercises": [
+      {
+       "exercise_id": 1,
+       "reps": 8,
+       "rest_s": 150,
+       "sets": 4
+      },
+      {
+       "exercise_id": 5,
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 4
+      },
+      {
+       "exercise_id": 4,
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 6,
+       "reps": 8,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 9,
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      },
+      {
+       "exercise_id": 10,
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      }
+     ],
+     "id": 3,
+     "kind": "strength",
+     "minutes": 45,
+     "offset": 3,
+     "title": "Верх тела · Сила"
+    },
+    {
+     "day_index": 3,
+     "exercises": [
+      {
+       "exercise_id": 16,
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      },
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 4,
+     "kind": "mobility",
+     "minutes": 25,
+     "offset": 5,
+     "title": "Кор и мобильность"
+    }
+   ],
+   "description": "Четыре тренировки в неделю: ноги, интервалы, верх тела и кор. Вес растёт по правилу двойной прогрессии.",
+   "icon": "dumbbell",
+   "id": 1,
+   "level": "Средний",
+   "minutes": 45,
+   "per_week": 4,
+   "position": 0,
+   "slug": "strength-tone",
+   "title": "Сила и рельеф",
+   "weeks": 8
+  },
+  {
+   "color": "cyan",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [],
+     "id": 5,
+     "kind": "run",
+     "minutes": 30,
+     "offset": 0,
+     "title": "Бег · Интервалы"
+    },
+    {
+     "day_index": 1,
+     "exercises": [],
+     "id": 6,
+     "kind": "run",
+     "minutes": 35,
+     "offset": 2,
+     "title": "Бег · Темп"
+    },
+    {
+     "day_index": 2,
+     "exercises": [],
+     "id": 7,
+     "kind": "run",
+     "minutes": 50,
+     "offset": 5,
+     "title": "Бег · Длинный"
+    }
+   ],
+   "description": "От чередования бега и ходьбы до 10 км без остановки за шесть недель.",
+   "icon": "pulse",
+   "id": 2,
+   "level": "Новичок",
+   "minutes": 30,
+   "per_week": 3,
+   "position": 1,
+   "slug": "couch-to-10k",
+   "title": "Бег с нуля до 10 км",
+   "weeks": 6
+  },
+  {
+   "color": "pink",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [],
+     "id": 8,
+     "kind": "hiit",
+     "minutes": 20,
+     "offset": 0,
+     "title": "HIIT · Табата"
+    },
+    {
+     "day_index": 1,
+     "exercises": [],
+     "id": 9,
+     "kind": "hiit",
+     "minutes": 20,
+     "offset": 2,
+     "title": "HIIT · Лесенка"
+    },
+    {
+     "day_index": 2,
+     "exercises": [],
+     "id": 10,
+     "kind": "hiit",
+     "minutes": 20,
+     "offset": 4,
+     "title": "HIIT · Круговая"
+    }
+   ],
+   "description": "Короткие интервальные тренировки без инвентаря — 20 минут, три раза в неделю.",
+   "icon": "heart",
+   "id": 3,
+   "level": "Средний",
+   "minutes": 20,
+   "per_week": 3,
+   "position": 2,
+   "slug": "hiit-home",
+   "title": "HIIT дома",
+   "weeks": 4
+  },
+  {
+   "color": "violet",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 11,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 0,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 1,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 12,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 1,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 2,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 13,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 2,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 3,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 14,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 3,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 4,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 15,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 4,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 5,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 16,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 5,
+     "title": "Йога · Утро"
+    },
+    {
+     "day_index": 6,
+     "exercises": [
+      {
+       "exercise_id": 17,
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 17,
+     "kind": "mobility",
+     "minutes": 15,
+     "offset": 6,
+     "title": "Йога · Утро"
+    }
+   ],
+   "description": "Ежедневные 15 минут мобильности: спина, таз и плечи.",
+   "icon": "moon",
+   "id": 4,
+   "level": "Любой",
+   "minutes": 15,
+   "per_week": 7,
+   "position": 3,
+   "slug": "yoga-stretch",
+   "title": "Йога и растяжка",
+   "weeks": 4
+  }
+ ],
+ "sessions": [
+  {
+   "avg_hr": 135,
+   "date": "2026-07-20",
+   "distance_m": null,
+   "duration_s": 2982,
+   "id": 1,
+   "kcal": 343,
+   "kind": "strength",
+   "max_hr": 182,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 1,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 2,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 3,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 4,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 5,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 6,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 7,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 8,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 9,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 10,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 11,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 12,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 13,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 14,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 15,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 16,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    }
+   ],
+   "started_at": "2026-07-20T18:22:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 140,
+   "date": "2026-07-21",
+   "distance_m": 5200,
+   "duration_s": 1894,
+   "id": 2,
+   "kcal": 369,
+   "kind": "run",
+   "max_hr": 165,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-07-21T07:19:00",
+   "status": "done",
+   "title": "Бег · 5,2 км"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-07-22",
+   "distance_m": null,
+   "duration_s": 1153,
+   "id": 3,
+   "kcal": 212,
+   "kind": "hiit",
+   "max_hr": 171,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-07-22T19:26:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-07-23",
+   "distance_m": null,
+   "duration_s": 2590,
+   "id": 4,
+   "kcal": 298,
+   "kind": "strength",
+   "max_hr": 163,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 17,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 18,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 19,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 20,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 21,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 22,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 23,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 24,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 25,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 26,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 27,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 28,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 29,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 30,
+     "position": 14,
+     "reps": 5,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 31,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 32,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 33,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 34,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 35,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 36,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    }
+   ],
+   "started_at": "2026-07-23T18:37:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-07-26",
+   "distance_m": 5300,
+   "duration_s": 1930,
+   "id": 5,
+   "kcal": 377,
+   "kind": "run",
+   "max_hr": 169,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-07-26T07:19:00",
+   "status": "done",
+   "title": "Бег · 5,3 км"
+  },
+  {
+   "avg_hr": 138,
+   "date": "2026-07-27",
+   "distance_m": null,
+   "duration_s": 2960,
+   "id": 6,
+   "kcal": 340,
+   "kind": "strength",
+   "max_hr": 175,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 37,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 38,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 39,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 40,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 41,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 42,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 43,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 44,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 45,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 46,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 47,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 48,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 49,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 14.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 50,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 51,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 52,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 70.0
+    }
+   ],
+   "started_at": "2026-07-27T18:35:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 126,
+   "date": "2026-07-28",
+   "distance_m": 6200,
+   "duration_s": 2286,
+   "id": 7,
+   "kcal": 438,
+   "kind": "run",
+   "max_hr": 184,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-07-28T07:31:00",
+   "status": "done",
+   "title": "Бег · 6,2 км"
+  },
+  {
+   "avg_hr": 139,
+   "date": "2026-07-29",
+   "distance_m": null,
+   "duration_s": 1263,
+   "id": 8,
+   "kcal": 231,
+   "kind": "hiit",
+   "max_hr": 182,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-07-29T19:22:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 126,
+   "date": "2026-07-30",
+   "distance_m": null,
+   "duration_s": 2624,
+   "id": 9,
+   "kcal": 301,
+   "kind": "strength",
+   "max_hr": 183,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 53,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 54,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 55,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 56,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 67.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 57,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 58,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 59,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 60,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 61,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 62,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 63,
+     "position": 11,
+     "reps": 7,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 64,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 65,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 66,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 67,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 68,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 69,
+     "position": 17,
+     "reps": 10,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 70,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 71,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 72,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.0
+    }
+   ],
+   "started_at": "2026-07-30T18:45:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 148,
+   "date": "2026-08-02",
+   "distance_m": 7100,
+   "duration_s": 2552,
+   "id": 10,
+   "kcal": 502,
+   "kind": "run",
+   "max_hr": 164,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-02T07:23:00",
+   "status": "done",
+   "title": "Бег · 7,1 км"
+  },
+  {
+   "avg_hr": 139,
+   "date": "2026-08-03",
+   "distance_m": null,
+   "duration_s": 3193,
+   "id": 11,
+   "kcal": 366,
+   "kind": "strength",
+   "max_hr": 164,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 73,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 74,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 75,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 76,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 77,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 78,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 79,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 80,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 81,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 82,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 83,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 84,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 85,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 86,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 87,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 88,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    }
+   ],
+   "started_at": "2026-08-03T18:38:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 147,
+   "date": "2026-08-06",
+   "distance_m": null,
+   "duration_s": 2825,
+   "id": 12,
+   "kcal": 323,
+   "kind": "strength",
+   "max_hr": 179,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 89,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 90,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 91,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 92,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 93,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 94,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 95,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 96,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 97,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 98,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 99,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 100,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 101,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 102,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 103,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 104,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 105,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 106,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 107,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 108,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    }
+   ],
+   "started_at": "2026-08-06T18:28:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 146,
+   "date": "2026-08-09",
+   "distance_m": 6900,
+   "duration_s": 2418,
+   "id": 13,
+   "kcal": 489,
+   "kind": "run",
+   "max_hr": 165,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-09T07:26:00",
+   "status": "done",
+   "title": "Бег · 6,9 км"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-08-10",
+   "distance_m": null,
+   "duration_s": 3303,
+   "id": 14,
+   "kcal": 377,
+   "kind": "strength",
+   "max_hr": 176,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 109,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 110,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 111,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 112,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 113,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 114,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 115,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 116,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 117,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 118,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 125.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 119,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 120,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 121,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 19.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 122,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 123,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 124,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 75.0
+    }
+   ],
+   "started_at": "2026-08-10T18:38:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 144,
+   "date": "2026-08-11",
+   "distance_m": 5600,
+   "duration_s": 2033,
+   "id": 15,
+   "kcal": 393,
+   "kind": "run",
+   "max_hr": 174,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-11T07:08:00",
+   "status": "done",
+   "title": "Бег · 5,6 км"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-08-12",
+   "distance_m": null,
+   "duration_s": 1083,
+   "id": 16,
+   "kcal": 197,
+   "kind": "hiit",
+   "max_hr": 175,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-12T19:29:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 128,
+   "date": "2026-08-13",
+   "distance_m": null,
+   "duration_s": 2546,
+   "id": 17,
+   "kcal": 289,
+   "kind": "strength",
+   "max_hr": 179,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 125,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 126,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 127,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 128,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 129,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 130,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 131,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 132,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 52.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 133,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 134,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 135,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 35.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 136,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 137,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 138,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 139,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 140,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 141,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 8.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 142,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 143,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 144,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 17.5
+    }
+   ],
+   "started_at": "2026-08-13T18:35:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-08-16",
+   "distance_m": 6800,
+   "duration_s": 2359,
+   "id": 18,
+   "kcal": 481,
+   "kind": "run",
+   "max_hr": 184,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-16T07:01:00",
+   "status": "done",
+   "title": "Бег · 6,8 км"
+  },
+  {
+   "avg_hr": 130,
+   "date": "2026-08-17",
+   "distance_m": null,
+   "duration_s": 2902,
+   "id": 19,
+   "kcal": 328,
+   "kind": "strength",
+   "max_hr": 173,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 145,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 146,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 147,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 148,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 149,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 150,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 151,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 152,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 153,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 154,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 155,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 156,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 157,
+     "position": 13,
+     "reps": 7,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 158,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 159,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 160,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    }
+   ],
+   "started_at": "2026-08-17T18:25:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-08-18",
+   "distance_m": 5800,
+   "duration_s": 2028,
+   "id": 20,
+   "kcal": 408,
+   "kind": "run",
+   "max_hr": 179,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-18T07:40:00",
+   "status": "done",
+   "title": "Бег · 5,8 км"
+  },
+  {
+   "avg_hr": 143,
+   "date": "2026-08-19",
+   "distance_m": null,
+   "duration_s": 1370,
+   "id": 21,
+   "kcal": 248,
+   "kind": "hiit",
+   "max_hr": 177,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-19T19:23:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 141,
+   "date": "2026-08-20",
+   "distance_m": null,
+   "duration_s": 2639,
+   "id": 22,
+   "kcal": 299,
+   "kind": "strength",
+   "max_hr": 178,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 161,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 162,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 163,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 164,
+     "position": 4,
+     "reps": 7,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 165,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 166,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 167,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 168,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 169,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 170,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 171,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 172,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 173,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 174,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 175,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 176,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 177,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 178,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 179,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 180,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    }
+   ],
+   "started_at": "2026-08-20T18:37:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-08-23",
+   "distance_m": 8000,
+   "duration_s": 2840,
+   "id": 23,
+   "kcal": 563,
+   "kind": "run",
+   "max_hr": 182,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-23T07:30:00",
+   "status": "done",
+   "title": "Бег · 8,0 км"
+  },
+  {
+   "avg_hr": 133,
+   "date": "2026-08-24",
+   "distance_m": null,
+   "duration_s": 2936,
+   "id": 24,
+   "kcal": 333,
+   "kind": "strength",
+   "max_hr": 164,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 181,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 182,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 183,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 184,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 185,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 186,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 187,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 70.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 188,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 189,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 190,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 130.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 191,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 192,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 193,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 194,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 195,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 196,
+     "position": 16,
+     "reps": 8,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    }
+   ],
+   "started_at": "2026-08-24T18:42:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 148,
+   "date": "2026-08-25",
+   "distance_m": 6100,
+   "duration_s": 2160,
+   "id": 25,
+   "kcal": 430,
+   "kind": "run",
+   "max_hr": 167,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-25T07:04:00",
+   "status": "done",
+   "title": "Бег · 6,1 км"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-08-27",
+   "distance_m": null,
+   "duration_s": 2505,
+   "id": 26,
+   "kcal": 284,
+   "kind": "strength",
+   "max_hr": 174,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 197,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 198,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 199,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 200,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 201,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 202,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 203,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 204,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 55.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 205,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 206,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 207,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 37.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 208,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 209,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 210,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 211,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 212,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 213,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 10.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 214,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 215,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 216,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.0
+    }
+   ],
+   "started_at": "2026-08-27T18:36:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 136,
+   "date": "2026-08-30",
+   "distance_m": 6100,
+   "duration_s": 2097,
+   "id": 27,
+   "kcal": 429,
+   "kind": "run",
+   "max_hr": 178,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-08-30T07:39:00",
+   "status": "done",
+   "title": "Бег · 6,1 км"
+  },
+  {
+   "avg_hr": 132,
+   "date": "2026-08-31",
+   "distance_m": null,
+   "duration_s": 3371,
+   "id": 28,
+   "kcal": 382,
+   "kind": "strength",
+   "max_hr": 163,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 217,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 218,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 219,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 220,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 221,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 222,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 223,
+     "position": 7,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 224,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 225,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 226,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 227,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 228,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 229,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 24.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 230,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 231,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 232,
+     "position": 16,
+     "reps": 7,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 80.0
+    }
+   ],
+   "started_at": "2026-08-31T18:28:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 130,
+   "date": "2026-09-02",
+   "distance_m": null,
+   "duration_s": 1179,
+   "id": 29,
+   "kcal": 214,
+   "kind": "hiit",
+   "max_hr": 178,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-02T19:25:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 148,
+   "date": "2026-09-03",
+   "distance_m": null,
+   "duration_s": 2588,
+   "id": 30,
+   "kcal": 293,
+   "kind": "strength",
+   "max_hr": 173,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 233,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 234,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 235,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 236,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 237,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 238,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 239,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 240,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 241,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 242,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 243,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 244,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 245,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 246,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 247,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 248,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 249,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 250,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 251,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 252,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    }
+   ],
+   "started_at": "2026-09-03T18:26:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 147,
+   "date": "2026-09-06",
+   "distance_m": 5000,
+   "duration_s": 1735,
+   "id": 31,
+   "kcal": 351,
+   "kind": "run",
+   "max_hr": 174,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-06T07:40:00",
+   "status": "done",
+   "title": "Бег · 5,0 км"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-09-07",
+   "distance_m": null,
+   "duration_s": 2922,
+   "id": 32,
+   "kcal": 329,
+   "kind": "strength",
+   "max_hr": 183,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 253,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 254,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 255,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 256,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 257,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 258,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 259,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 260,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 261,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 262,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 135.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 263,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 264,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 265,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 266,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 267,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 268,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    }
+   ],
+   "started_at": "2026-09-07T18:23:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-09-08",
+   "distance_m": 5800,
+   "duration_s": 1940,
+   "id": 33,
+   "kcal": 408,
+   "kind": "run",
+   "max_hr": 172,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-08T07:34:00",
+   "status": "done",
+   "title": "Бег · 5,8 км"
+  },
+  {
+   "avg_hr": 136,
+   "date": "2026-09-10",
+   "distance_m": null,
+   "duration_s": 2469,
+   "id": 34,
+   "kcal": 278,
+   "kind": "strength",
+   "max_hr": 162,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 269,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 270,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 271,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 272,
+     "position": 4,
+     "reps": 6,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 273,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 274,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 275,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 276,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 57.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 277,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 278,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 279,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 40.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 280,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 281,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 282,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 283,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 284,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 285,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 13.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 286,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 287,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 288,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 22.5
+    }
+   ],
+   "started_at": "2026-09-10T18:33:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-09-13",
+   "distance_m": 5200,
+   "duration_s": 1791,
+   "id": 35,
+   "kcal": 363,
+   "kind": "run",
+   "max_hr": 172,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-13T07:14:00",
+   "status": "done",
+   "title": "Бег · 5,2 км"
+  },
+  {
+   "avg_hr": 146,
+   "date": "2026-09-14",
+   "distance_m": null,
+   "duration_s": 3379,
+   "id": 36,
+   "kcal": 378,
+   "kind": "strength",
+   "max_hr": 183,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 289,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 290,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 291,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 292,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 293,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 294,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 295,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 296,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 297,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 298,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 299,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 300,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 301,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 29.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 302,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 303,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 304,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 72.5
+    }
+   ],
+   "started_at": "2026-09-14T18:34:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 147,
+   "date": "2026-09-15",
+   "distance_m": 5400,
+   "duration_s": 1838,
+   "id": 37,
+   "kcal": 378,
+   "kind": "run",
+   "max_hr": 162,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-15T07:02:00",
+   "status": "done",
+   "title": "Бег · 5,4 км"
+  },
+  {
+   "avg_hr": 133,
+   "date": "2026-09-16",
+   "distance_m": null,
+   "duration_s": 1329,
+   "id": 38,
+   "kcal": 237,
+   "kind": "hiit",
+   "max_hr": 177,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-16T19:22:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-09-17",
+   "distance_m": null,
+   "duration_s": 2730,
+   "id": 39,
+   "kcal": 304,
+   "kind": "strength",
+   "max_hr": 179,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 305,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 306,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 307,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 308,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 309,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 310,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 311,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 312,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 313,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 314,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 315,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 316,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 317,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 318,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 319,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 320,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 321,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 322,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 323,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 324,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    }
+   ],
+   "started_at": "2026-09-17T18:37:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 136,
+   "date": "2026-09-20",
+   "distance_m": 5200,
+   "duration_s": 1722,
+   "id": 40,
+   "kcal": 365,
+   "kind": "run",
+   "max_hr": 162,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-20T07:05:00",
+   "status": "done",
+   "title": "Бег · 5,2 км"
+  },
+  {
+   "avg_hr": 132,
+   "date": "2026-09-21",
+   "distance_m": null,
+   "duration_s": 2983,
+   "id": 41,
+   "kcal": 334,
+   "kind": "strength",
+   "max_hr": 174,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 325,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 326,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 327,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 328,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 100.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 329,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 330,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 331,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 332,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 333,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 334,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 140.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 335,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 336,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 337,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 338,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 339,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 340,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    }
+   ],
+   "started_at": "2026-09-21T18:44:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 138,
+   "date": "2026-09-22",
+   "distance_m": 5400,
+   "duration_s": 1833,
+   "id": 42,
+   "kcal": 377,
+   "kind": "run",
+   "max_hr": 178,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-22T07:30:00",
+   "status": "done",
+   "title": "Бег · 5,4 км"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-09-24",
+   "distance_m": null,
+   "duration_s": 2587,
+   "id": 43,
+   "kcal": 288,
+   "kind": "strength",
+   "max_hr": 169,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 341,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 342,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 343,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 344,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 75.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 345,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 346,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 347,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 348,
+     "position": 8,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 349,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 350,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 351,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 42.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 352,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 353,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 354,
+     "position": 14,
+     "reps": 6,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 355,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 356,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 357,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 15.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 358,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 359,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 360,
+     "position": 20,
+     "reps": 9,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    }
+   ],
+   "started_at": "2026-09-24T18:34:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 131,
+   "date": "2026-09-27",
+   "distance_m": 6400,
+   "duration_s": 2119,
+   "id": 44,
+   "kcal": 446,
+   "kind": "run",
+   "max_hr": 172,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-27T07:32:00",
+   "status": "done",
+   "title": "Бег · 6,4 км"
+  },
+  {
+   "avg_hr": 144,
+   "date": "2026-09-28",
+   "distance_m": null,
+   "duration_s": 3098,
+   "id": 45,
+   "kcal": 346,
+   "kind": "strength",
+   "max_hr": 184,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 361,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 362,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 363,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 364,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 365,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 366,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 367,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 368,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 369,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 370,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 371,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 372,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 373,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 34.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 374,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 375,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 376,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 77.5
+    }
+   ],
+   "started_at": "2026-09-28T18:43:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-09-30",
+   "distance_m": null,
+   "duration_s": 1097,
+   "id": 46,
+   "kcal": 195,
+   "kind": "hiit",
+   "max_hr": 176,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-09-30T19:13:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 133,
+   "date": "2026-10-01",
+   "distance_m": null,
+   "duration_s": 2867,
+   "id": 47,
+   "kcal": 319,
+   "kind": "strength",
+   "max_hr": 166,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 377,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 378,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 379,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 380,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 381,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 382,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 383,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 384,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 385,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 386,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 387,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 388,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 389,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 390,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 391,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 392,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 393,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 394,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 395,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 396,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    }
+   ],
+   "started_at": "2026-10-01T18:37:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-10-04",
+   "distance_m": 8200,
+   "duration_s": 2652,
+   "id": 48,
+   "kcal": 572,
+   "kind": "run",
+   "max_hr": 171,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-04T07:40:00",
+   "status": "done",
+   "title": "Бег · 8,2 км"
+  },
+  {
+   "avg_hr": 132,
+   "date": "2026-10-05",
+   "distance_m": null,
+   "duration_s": 3249,
+   "id": 49,
+   "kcal": 360,
+   "kind": "strength",
+   "max_hr": 164,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 397,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 398,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 399,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 400,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 105.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 401,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 402,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 403,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 404,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 405,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 406,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 145.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 407,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 408,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 409,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 410,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 411,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 412,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    }
+   ],
+   "started_at": "2026-10-05T18:38:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 140,
+   "date": "2026-10-08",
+   "distance_m": null,
+   "duration_s": 2793,
+   "id": 50,
+   "kcal": 309,
+   "kind": "strength",
+   "max_hr": 182,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 413,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 414,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 415,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 416,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 77.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 417,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 418,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 419,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 420,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 60.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 421,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 422,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 423,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 45.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 424,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 425,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 426,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 427,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 428,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 429,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 18.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 430,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 431,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 432,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 25.0
+    }
+   ],
+   "started_at": "2026-10-08T18:39:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 137,
+   "date": "2026-10-11",
+   "distance_m": 8000,
+   "duration_s": 2629,
+   "id": 51,
+   "kcal": 555,
+   "kind": "run",
+   "max_hr": 177,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-11T07:21:00",
+   "status": "done",
+   "title": "Бег · 8,0 км"
+  },
+  {
+   "avg_hr": 141,
+   "date": "2026-10-12",
+   "distance_m": null,
+   "duration_s": 3072,
+   "id": 52,
+   "kcal": 341,
+   "kind": "strength",
+   "max_hr": 171,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 433,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 434,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 435,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 436,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 437,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 438,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 439,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 85.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 440,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 441,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 442,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 443,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 444,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 445,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 39.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 446,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 447,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 448,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 82.5
+    }
+   ],
+   "started_at": "2026-10-12T18:38:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 138,
+   "date": "2026-10-15",
+   "distance_m": null,
+   "duration_s": 2762,
+   "id": 53,
+   "kcal": 304,
+   "kind": "strength",
+   "max_hr": 162,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 449,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 450,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 451,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 452,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 453,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 454,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 455,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 456,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 457,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 458,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 459,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 460,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 461,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 462,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 463,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 464,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 465,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 466,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 467,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 468,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    }
+   ],
+   "started_at": "2026-10-15T18:30:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 142,
+   "date": "2026-10-18",
+   "distance_m": 7700,
+   "duration_s": 2443,
+   "id": 54,
+   "kcal": 534,
+   "kind": "run",
+   "max_hr": 181,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-18T07:36:00",
+   "status": "done",
+   "title": "Бег · 7,7 км"
+  },
+  {
+   "avg_hr": 130,
+   "date": "2026-10-19",
+   "distance_m": null,
+   "duration_s": 3360,
+   "id": 55,
+   "kcal": 369,
+   "kind": "strength",
+   "max_hr": 176,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 469,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 470,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 471,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 472,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 110.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 473,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 474,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 475,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 476,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 477,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 478,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 150.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 479,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 480,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 481,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 482,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 483,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 484,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    }
+   ],
+   "started_at": "2026-10-19T18:21:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 136,
+   "date": "2026-10-20",
+   "distance_m": 5800,
+   "duration_s": 1868,
+   "id": 56,
+   "kcal": 402,
+   "kind": "run",
+   "max_hr": 180,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-20T07:00:00",
+   "status": "done",
+   "title": "Бег · 5,8 км"
+  },
+  {
+   "avg_hr": 131,
+   "date": "2026-10-21",
+   "distance_m": null,
+   "duration_s": 1208,
+   "id": 57,
+   "kcal": 213,
+   "kind": "hiit",
+   "max_hr": 172,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-21T19:17:00",
+   "status": "done",
+   "title": "HIIT · 20 мин"
+  },
+  {
+   "avg_hr": 145,
+   "date": "2026-10-22",
+   "distance_m": null,
+   "duration_s": 2512,
+   "id": 58,
+   "kcal": 277,
+   "kind": "strength",
+   "max_hr": 173,
+   "program_day_id": null,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 485,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 486,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 487,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 488,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 80.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 489,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 490,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 491,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 492,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 62.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 493,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 494,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 495,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 47.5
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 496,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 497,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 498,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 499,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 500,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 501,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 20.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 502,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 503,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 504,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 27.5
+    }
+   ],
+   "started_at": "2026-10-22T18:37:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 134,
+   "date": "2026-10-25",
+   "distance_m": 8400,
+   "duration_s": 2729,
+   "id": 59,
+   "kcal": 580,
+   "kind": "run",
+   "max_hr": 164,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-25T07:19:00",
+   "status": "done",
+   "title": "Бег · 8,4 км"
+  },
+  {
+   "avg_hr": 133,
+   "date": "2026-10-26",
+   "distance_m": null,
+   "duration_s": 3409,
+   "id": 60,
+   "kcal": 375,
+   "kind": "strength",
+   "max_hr": 184,
+   "program_day_id": 1,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 505,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 506,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 507,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 508,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 509,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 510,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 511,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 90.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 512,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 513,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 514,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 515,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 516,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 517,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 44.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 518,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 519,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 520,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 87.5
+    }
+   ],
+   "started_at": "2026-10-26T18:30:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 144,
+   "date": "2026-10-27",
+   "distance_m": 5400,
+   "duration_s": 1725,
+   "id": 61,
+   "kcal": 375,
+   "kind": "run",
+   "max_hr": 174,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-10-27T07:09:00",
+   "status": "done",
+   "title": "Бег · 5,4 км"
+  },
+  {
+   "avg_hr": 135,
+   "date": "2026-10-28",
+   "distance_m": null,
+   "duration_s": 1850,
+   "id": 62,
+   "kcal": 324,
+   "kind": "hiit",
+   "max_hr": 179,
+   "program_day_id": 2,
+   "sets": [],
+   "started_at": "2026-10-28T19:30:00",
+   "status": "done",
+   "title": "Кардио · Интервалы"
+  },
+  {
+   "avg_hr": 126,
+   "date": "2026-10-29",
+   "distance_m": null,
+   "duration_s": 2497,
+   "id": 63,
+   "kcal": 273,
+   "kind": "strength",
+   "max_hr": 174,
+   "program_day_id": 3,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 521,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 522,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 523,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 524,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 525,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 526,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 527,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 528,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 529,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 530,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 531,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 532,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 533,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 534,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 535,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 536,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 537,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 538,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 539,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 540,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    }
+   ],
+   "started_at": "2026-10-29T18:26:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 131,
+   "date": "2026-10-31",
+   "distance_m": null,
+   "duration_s": 1442,
+   "id": 64,
+   "kcal": 89,
+   "kind": "mobility",
+   "max_hr": 178,
+   "program_day_id": 4,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 541,
+     "position": 1,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 542,
+     "position": 2,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 543,
+     "position": 3,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 544,
+     "position": 4,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 545,
+     "position": 5,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 546,
+     "position": 6,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 18,
+     "id": 547,
+     "position": 7,
+     "reps": 8,
+     "rest_s": 30,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 18,
+     "id": 548,
+     "position": 8,
+     "reps": 8,
+     "rest_s": 30,
+     "target_reps": 8,
+     "weight": 0.0
+    }
+   ],
+   "started_at": "2026-10-31T10:40:00",
+   "status": "done",
+   "title": "Кор и мобильность"
+  },
+  {
+   "avg_hr": 146,
+   "date": "2026-11-01",
+   "distance_m": 7800,
+   "duration_s": 2500,
+   "id": 65,
+   "kcal": 537,
+   "kind": "run",
+   "max_hr": 168,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-11-01T07:15:00",
+   "status": "done",
+   "title": "Бег · 7,8 км"
+  },
+  {
+   "avg_hr": 147,
+   "date": "2026-11-02",
+   "distance_m": null,
+   "duration_s": 2907,
+   "id": 66,
+   "kcal": 317,
+   "kind": "strength",
+   "max_hr": 167,
+   "program_day_id": 1,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 549,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 550,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 551,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 552,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 115.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 553,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 554,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 555,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 556,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 557,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 558,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 155.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 559,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 560,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 561,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 562,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 563,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 564,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    }
+   ],
+   "started_at": "2026-11-02T18:22:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 128,
+   "date": "2026-11-04",
+   "distance_m": null,
+   "duration_s": 1793,
+   "id": 67,
+   "kcal": 315,
+   "kind": "hiit",
+   "max_hr": 182,
+   "program_day_id": 2,
+   "sets": [],
+   "started_at": "2026-11-04T19:12:00",
+   "status": "done",
+   "title": "Кардио · Интервалы"
+  },
+  {
+   "avg_hr": 141,
+   "date": "2026-11-05",
+   "distance_m": null,
+   "duration_s": 2815,
+   "id": 68,
+   "kcal": 308,
+   "kind": "strength",
+   "max_hr": 184,
+   "program_day_id": 3,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 565,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 566,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 567,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 1,
+     "id": 568,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 150,
+     "target_reps": 8,
+     "weight": 82.5
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 569,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 570,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 571,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 5,
+     "id": 572,
+     "position": 8,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 65.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 573,
+     "position": 9,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 574,
+     "position": 10,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 4,
+     "id": 575,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 50.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 576,
+     "position": 12,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 577,
+     "position": 13,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 6,
+     "id": 578,
+     "position": 14,
+     "reps": 8,
+     "rest_s": 120,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 579,
+     "position": 15,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 580,
+     "position": 16,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 9,
+     "id": 581,
+     "position": 17,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 23.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 582,
+     "position": 18,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 583,
+     "position": 19,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    },
+    {
+     "done": true,
+     "exercise_id": 10,
+     "id": 584,
+     "position": 20,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 30.0
+    }
+   ],
+   "started_at": "2026-11-05T18:22:00",
+   "status": "done",
+   "title": "Верх тела · Сила"
+  },
+  {
+   "avg_hr": 139,
+   "date": "2026-11-07",
+   "distance_m": null,
+   "duration_s": 1436,
+   "id": 69,
+   "kcal": 88,
+   "kind": "mobility",
+   "max_hr": 166,
+   "program_day_id": 4,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 585,
+     "position": 1,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 586,
+     "position": 2,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 16,
+     "id": 587,
+     "position": 3,
+     "reps": 12,
+     "rest_s": 60,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 588,
+     "position": 4,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 589,
+     "position": 5,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 17,
+     "id": 590,
+     "position": 6,
+     "reps": 12,
+     "rest_s": 45,
+     "target_reps": 12,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 18,
+     "id": 591,
+     "position": 7,
+     "reps": 8,
+     "rest_s": 30,
+     "target_reps": 8,
+     "weight": 0.0
+    },
+    {
+     "done": true,
+     "exercise_id": 18,
+     "id": 592,
+     "position": 8,
+     "reps": 8,
+     "rest_s": 30,
+     "target_reps": 8,
+     "weight": 0.0
+    }
+   ],
+   "started_at": "2026-11-07T10:07:00",
+   "status": "done",
+   "title": "Кор и мобильность"
+  },
+  {
+   "avg_hr": 137,
+   "date": "2026-11-08",
+   "distance_m": 5200,
+   "duration_s": 1597,
+   "id": 70,
+   "kcal": 360,
+   "kind": "run",
+   "max_hr": 183,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-11-08T07:04:00",
+   "status": "done",
+   "title": "Бег · 5,2 км"
+  },
+  {
+   "avg_hr": 127,
+   "date": "2026-11-09",
+   "distance_m": null,
+   "duration_s": 3016,
+   "id": 71,
+   "kcal": 329,
+   "kind": "strength",
+   "max_hr": 166,
+   "program_day_id": 1,
+   "sets": [
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 593,
+     "position": 1,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 594,
+     "position": 2,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 595,
+     "position": 3,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 2,
+     "id": 596,
+     "position": 4,
+     "reps": 8,
+     "rest_s": 180,
+     "target_reps": 8,
+     "weight": 120.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 597,
+     "position": 5,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 598,
+     "position": 6,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 12,
+     "id": 599,
+     "position": 7,
+     "reps": 10,
+     "rest_s": 120,
+     "target_reps": 10,
+     "weight": 95.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 600,
+     "position": 8,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 160.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 601,
+     "position": 9,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 160.0
+    },
+    {
+     "done": true,
+     "exercise_id": 13,
+     "id": 602,
+     "position": 10,
+     "reps": 12,
+     "rest_s": 120,
+     "target_reps": 12,
+     "weight": 160.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 603,
+     "position": 11,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 604,
+     "position": 12,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 14,
+     "id": 605,
+     "position": 13,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 49.0
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 606,
+     "position": 14,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 607,
+     "position": 15,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    },
+    {
+     "done": true,
+     "exercise_id": 15,
+     "id": 608,
+     "position": 16,
+     "reps": 10,
+     "rest_s": 90,
+     "target_reps": 10,
+     "weight": 92.5
+    }
+   ],
+   "started_at": "2026-11-09T18:45:00",
+   "status": "done",
+   "title": "Ноги · Сила"
+  },
+  {
+   "avg_hr": 147,
+   "date": "2026-11-10",
+   "distance_m": 5600,
+   "duration_s": 1778,
+   "id": 72,
+   "kcal": 385,
+   "kind": "run",
+   "max_hr": 165,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-11-10T07:39:00",
+   "status": "done",
+   "title": "Бег · 5,6 км"
+  },
+  {
+   "avg_hr": 137,
+   "date": "2026-11-11",
+   "distance_m": 5200,
+   "duration_s": 1632,
+   "id": 73,
+   "kcal": 358,
+   "kind": "run",
+   "max_hr": 171,
+   "program_day_id": null,
+   "sets": [],
+   "started_at": "2026-11-11T07:05:00",
+   "status": "done",
+   "title": "Бег · 5,2 км"
+  },
+  {
+   "avg_hr": 139,
+   "date": "2026-11-11",
+   "distance_m": null,
+   "duration_s": 1973,
+   "id": 74,
+   "kcal": 344,
+   "kind": "hiit",
+   "max_hr": 162,
+   "program_day_id": 2,
+   "sets": [],
+   "started_at": "2026-11-11T19:38:00",
+   "status": "done",
+   "title": "Кардио · Интервалы"
+  }
+ ],
+ "user": {
+  "email": "demo@forma.app",
+  "goals": {
+   "carbs_g": 250,
+   "exercise_min": 60,
+   "fat_g": 70,
+   "move_kcal": 750,
+   "protein_g": 150,
+   "steps": 10000,
+   "water_ml": 2500,
+   "workouts_month": 20
+  },
+  "id": 1,
+  "name": "Алекс Ким",
+  "tz": "Asia/Tashkent"
+ },
+ "weights": [
+  {
+   "date": "2026-07-20",
+   "weight": 82.7
+  },
+  {
+   "date": "2026-07-22",
+   "weight": 82.8
+  },
+  {
+   "date": "2026-07-24",
+   "weight": 82.7
+  },
+  {
+   "date": "2026-07-26",
+   "weight": 82.8
+  },
+  {
+   "date": "2026-07-28",
+   "weight": 82.4
+  },
+  {
+   "date": "2026-07-30",
+   "weight": 82.6
+  },
+  {
+   "date": "2026-08-01",
+   "weight": 82.2
+  },
+  {
+   "date": "2026-08-03",
+   "weight": 82.5
+  },
+  {
+   "date": "2026-08-05",
+   "weight": 82.2
+  },
+  {
+   "date": "2026-08-07",
+   "weight": 82.0
+  },
+  {
+   "date": "2026-08-09",
+   "weight": 82.1
+  },
+  {
+   "date": "2026-08-11",
+   "weight": 81.8
+  },
+  {
+   "date": "2026-08-13",
+   "weight": 81.8
+  },
+  {
+   "date": "2026-08-15",
+   "weight": 81.8
+  },
+  {
+   "date": "2026-08-17",
+   "weight": 81.5
+  },
+  {
+   "date": "2026-08-19",
+   "weight": 81.6
+  },
+  {
+   "date": "2026-08-21",
+   "weight": 81.4
+  },
+  {
+   "date": "2026-08-23",
+   "weight": 81.7
+  },
+  {
+   "date": "2026-08-25",
+   "weight": 81.7
+  },
+  {
+   "date": "2026-08-27",
+   "weight": 81.5
+  },
+  {
+   "date": "2026-08-29",
+   "weight": 81.2
+  },
+  {
+   "date": "2026-08-31",
+   "weight": 81.5
+  },
+  {
+   "date": "2026-09-02",
+   "weight": 81.5
+  },
+  {
+   "date": "2026-09-04",
+   "weight": 80.8
+  },
+  {
+   "date": "2026-09-06",
+   "weight": 81.1
+  },
+  {
+   "date": "2026-09-08",
+   "weight": 80.8
+  },
+  {
+   "date": "2026-09-10",
+   "weight": 81.1
+  },
+  {
+   "date": "2026-09-12",
+   "weight": 80.7
+  },
+  {
+   "date": "2026-09-14",
+   "weight": 80.6
+  },
+  {
+   "date": "2026-09-16",
+   "weight": 80.3
+  },
+  {
+   "date": "2026-09-18",
+   "weight": 80.7
+  },
+  {
+   "date": "2026-09-20",
+   "weight": 80.6
+  },
+  {
+   "date": "2026-09-22",
+   "weight": 80.5
+  },
+  {
+   "date": "2026-09-24",
+   "weight": 80.1
+  },
+  {
+   "date": "2026-09-26",
+   "weight": 79.9
+  },
+  {
+   "date": "2026-09-28",
+   "weight": 80.3
+  },
+  {
+   "date": "2026-09-30",
+   "weight": 80.1
+  },
+  {
+   "date": "2026-10-02",
+   "weight": 80.2
+  },
+  {
+   "date": "2026-10-04",
+   "weight": 79.8
+  },
+  {
+   "date": "2026-10-06",
+   "weight": 79.8
+  },
+  {
+   "date": "2026-10-08",
+   "weight": 79.6
+  },
+  {
+   "date": "2026-10-10",
+   "weight": 79.5
+  },
+  {
+   "date": "2026-10-12",
+   "weight": 79.9
+  },
+  {
+   "date": "2026-10-14",
+   "weight": 79.3
+  },
+  {
+   "date": "2026-10-16",
+   "weight": 79.7
+  },
+  {
+   "date": "2026-10-18",
+   "weight": 79.1
+  },
+  {
+   "date": "2026-10-20",
+   "weight": 79.3
+  },
+  {
+   "date": "2026-10-22",
+   "weight": 79.3
+  },
+  {
+   "date": "2026-10-24",
+   "weight": 79.1
+  },
+  {
+   "date": "2026-10-26",
+   "weight": 79.3
+  },
+  {
+   "date": "2026-10-28",
+   "weight": 78.7
+  },
+  {
+   "date": "2026-10-30",
+   "weight": 79.0
+  },
+  {
+   "date": "2026-11-01",
+   "weight": 78.6
+  },
+  {
+   "date": "2026-11-03",
+   "weight": 79.0
+  },
+  {
+   "date": "2026-11-05",
+   "weight": 78.8
+  },
+  {
+   "date": "2026-11-07",
+   "weight": 78.6
+  },
+  {
+   "date": "2026-11-09",
+   "weight": 78.5
+  },
+  {
+   "date": "2026-11-11",
+   "weight": 78.4
+  },
+  {
+   "date": "2026-11-12",
+   "weight": 78.4
+  }
+ ]
+}

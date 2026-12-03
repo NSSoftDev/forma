@@ -1,0 +1,7141 @@
+[
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/me",
+  "response": {
+   "email": "demo@forma.app",
+   "goals": {
+    "carbs_g": 250,
+    "exercise_min": 60,
+    "fat_g": 70,
+    "move_kcal": 750,
+    "protein_g": 150,
+    "steps": 10000,
+    "water_ml": 2500,
+    "workouts_month": 20
+   },
+   "id": 1,
+   "name": "Алекс Ким",
+   "tz": "Asia/Tashkent"
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/today",
+  "response": {
+   "coach_tip": "Жим лёжа: две тренировки подряд все подходы на 8 повторений — добавь 2,5 кг, до 85 кг.",
+   "date": "2026-11-12",
+   "month_goal": {
+    "days_left": 18,
+    "done": 10,
+    "goal": 20
+   },
+   "name": "Алекс",
+   "plan": {
+    "date": "2026-11-12",
+    "day_id": 3,
+    "exercises_count": 6,
+    "kind": "strength",
+    "minutes": 45,
+    "program_title": "Сила и рельеф",
+    "session_id": null,
+    "status": "today",
+    "title": "Верх тела · Сила"
+   },
+   "rings": {
+    "exercise": {
+     "goal": 60,
+     "value": 38
+    },
+    "move": {
+     "goal": 750,
+     "value": 612
+    },
+    "steps": {
+     "goal": 10000,
+     "value": 9140
+    }
+   },
+   "streak": {
+    "best": 12,
+    "days": 12
+   },
+   "vitals": {
+    "resting_hr": 72,
+    "sleep_min": 444,
+    "water_goal": 2500,
+    "water_ml": 1600
+   }
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/week",
+  "response": {
+   "change_pct": 5,
+   "days": [
+    {
+     "active_kcal": 920,
+     "date": "2026-11-09",
+     "weekday": "Пн"
+    },
+    {
+     "active_kcal": 946,
+     "date": "2026-11-10",
+     "weekday": "Вт"
+    },
+    {
+     "active_kcal": 686,
+     "date": "2026-11-11",
+     "weekday": "Ср"
+    },
+    {
+     "active_kcal": 612,
+     "date": "2026-11-12",
+     "weekday": "Чт"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-13",
+     "weekday": "Пт"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-14",
+     "weekday": "Сб"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-15",
+     "weekday": "Вс"
+    }
+   ],
+   "sessions": [
+    {
+     "date": "2026-11-11",
+     "distance_km": null,
+     "duration_min": 33,
+     "id": 74,
+     "kcal": 344,
+     "kind": "hiit",
+     "start_time": "19:38",
+     "title": "Кардио · Интервалы",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-11",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 73,
+     "kcal": 358,
+     "kind": "run",
+     "start_time": "07:05",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-10",
+     "distance_km": 5.6,
+     "duration_min": 30,
+     "id": 72,
+     "kcal": 385,
+     "kind": "run",
+     "start_time": "07:39",
+     "title": "Бег · 5,6 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-09",
+     "distance_km": null,
+     "duration_min": 50,
+     "id": 71,
+     "kcal": 329,
+     "kind": "strength",
+     "start_time": "18:45",
+     "title": "Ноги · Сила",
+     "volume_kg": 16695
+    },
+    {
+     "date": "2026-11-08",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 70,
+     "kcal": 360,
+     "kind": "run",
+     "start_time": "07:04",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    }
+   ],
+   "total_kcal": 3164
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/plan/week",
+  "response": {
+   "days": [
+    {
+     "date": "2026-11-09",
+     "weekday": "Пн",
+     "workout": {
+      "day_id": 1,
+      "exercises_count": 5,
+      "kind": "strength",
+      "minutes": 52,
+      "program_title": "Сила и рельеф",
+      "session_id": 71,
+      "status": "done",
+      "title": "Ноги · Сила"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "weekday": "Вт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-11",
+     "weekday": "Ср",
+     "workout": {
+      "day_id": 2,
+      "exercises_count": 0,
+      "kind": "hiit",
+      "minutes": 30,
+      "program_title": "Сила и рельеф",
+      "session_id": 74,
+      "status": "done",
+      "title": "Кардио · Интервалы"
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "weekday": "Чт",
+     "workout": {
+      "day_id": 3,
+      "exercises_count": 6,
+      "kind": "strength",
+      "minutes": 45,
+      "program_title": "Сила и рельеф",
+      "session_id": null,
+      "status": "today",
+      "title": "Верх тела · Сила"
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "weekday": "Пт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-14",
+     "weekday": "Сб",
+     "workout": {
+      "day_id": 4,
+      "exercises_count": 3,
+      "kind": "mobility",
+      "minutes": 25,
+      "program_title": "Сила и рельеф",
+      "session_id": null,
+      "status": "upcoming",
+      "title": "Кор и мобильность"
+     }
+    },
+    {
+     "date": "2026-11-15",
+     "weekday": "Вс",
+     "workout": null
+    }
+   ],
+   "program": {
+    "slug": "strength-tone",
+    "title": "Сила и рельеф",
+    "weeks": 8
+   },
+   "progress_pct": 31,
+   "week_no": 3
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/programs",
+  "response": [
+   {
+    "color": "magenta",
+    "description": "Четыре тренировки в неделю: ноги, интервалы, верх тела и кор. Вес растёт по правилу двойной прогрессии.",
+    "enrolled": true,
+    "icon": "dumbbell",
+    "level": "Средний",
+    "minutes": 45,
+    "per_week": 4,
+    "slug": "strength-tone",
+    "title": "Сила и рельеф",
+    "weeks": 8
+   },
+   {
+    "color": "cyan",
+    "description": "От чередования бега и ходьбы до 10 км без остановки за шесть недель.",
+    "enrolled": false,
+    "icon": "pulse",
+    "level": "Новичок",
+    "minutes": 30,
+    "per_week": 3,
+    "slug": "couch-to-10k",
+    "title": "Бег с нуля до 10 км",
+    "weeks": 6
+   },
+   {
+    "color": "pink",
+    "description": "Короткие интервальные тренировки без инвентаря — 20 минут, три раза в неделю.",
+    "enrolled": false,
+    "icon": "heart",
+    "level": "Средний",
+    "minutes": 20,
+    "per_week": 3,
+    "slug": "hiit-home",
+    "title": "HIIT дома",
+    "weeks": 4
+   },
+   {
+    "color": "violet",
+    "description": "Ежедневные 15 минут мобильности: спина, таз и плечи.",
+    "enrolled": false,
+    "icon": "moon",
+    "level": "Любой",
+    "minutes": 15,
+    "per_week": 7,
+    "slug": "yoga-stretch",
+    "title": "Йога и растяжка",
+    "weeks": 4
+   }
+  ],
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/programs/strength-tone",
+  "response": {
+   "color": "magenta",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [
+      {
+       "exercise_id": 2,
+       "muscle": "legs",
+       "name": "Присед со штангой",
+       "reps": 8,
+       "rest_s": 180,
+       "sets": 4
+      },
+      {
+       "exercise_id": 12,
+       "muscle": "legs",
+       "name": "Румынская тяга",
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 13,
+       "muscle": "legs",
+       "name": "Жим ногами",
+       "reps": 12,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 14,
+       "muscle": "legs",
+       "name": "Выпады с гантелями",
+       "reps": 10,
+       "rest_s": 90,
+       "sets": 3
+      },
+      {
+       "exercise_id": 15,
+       "muscle": "glutes",
+       "name": "Ягодичный мост",
+       "reps": 10,
+       "rest_s": 90,
+       "sets": 3
+      }
+     ],
+     "id": 1,
+     "kind": "strength",
+     "minutes": 52,
+     "title": "Ноги · Сила"
+    },
+    {
+     "day_index": 1,
+     "exercises": [],
+     "id": 2,
+     "kind": "hiit",
+     "minutes": 30,
+     "title": "Кардио · Интервалы"
+    },
+    {
+     "day_index": 2,
+     "exercises": [
+      {
+       "exercise_id": 1,
+       "muscle": "chest",
+       "name": "Жим лёжа",
+       "reps": 8,
+       "rest_s": 150,
+       "sets": 4
+      },
+      {
+       "exercise_id": 5,
+       "muscle": "back",
+       "name": "Тяга штанги в наклоне",
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 4
+      },
+      {
+       "exercise_id": 4,
+       "muscle": "shoulders",
+       "name": "Жим стоя",
+       "reps": 10,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 6,
+       "muscle": "back",
+       "name": "Подтягивания",
+       "reps": 8,
+       "rest_s": 120,
+       "sets": 3
+      },
+      {
+       "exercise_id": 9,
+       "muscle": "arms",
+       "name": "Подъём гантелей на бицепс",
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      },
+      {
+       "exercise_id": 10,
+       "muscle": "arms",
+       "name": "Разгибания на блоке",
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      }
+     ],
+     "id": 3,
+     "kind": "strength",
+     "minutes": 45,
+     "title": "Верх тела · Сила"
+    },
+    {
+     "day_index": 3,
+     "exercises": [
+      {
+       "exercise_id": 16,
+       "muscle": "core",
+       "name": "Подъём ног в висе",
+       "reps": 12,
+       "rest_s": 60,
+       "sets": 3
+      },
+      {
+       "exercise_id": 17,
+       "muscle": "core",
+       "name": "Мёртвый жук",
+       "reps": 12,
+       "rest_s": 45,
+       "sets": 3
+      },
+      {
+       "exercise_id": 18,
+       "muscle": "full",
+       "name": "Мобилизация таза 90/90",
+       "reps": 8,
+       "rest_s": 30,
+       "sets": 2
+      }
+     ],
+     "id": 4,
+     "kind": "mobility",
+     "minutes": 25,
+     "title": "Кор и мобильность"
+    }
+   ],
+   "description": "Четыре тренировки в неделю: ноги, интервалы, верх тела и кор. Вес растёт по правилу двойной прогрессии.",
+   "enrolled": true,
+   "icon": "dumbbell",
+   "level": "Средний",
+   "minutes": 45,
+   "per_week": 4,
+   "slug": "strength-tone",
+   "title": "Сила и рельеф",
+   "weeks": 8
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/programs/hiit-home",
+  "response": {
+   "color": "pink",
+   "days": [
+    {
+     "day_index": 0,
+     "exercises": [],
+     "id": 8,
+     "kind": "hiit",
+     "minutes": 20,
+     "title": "HIIT · Табата"
+    },
+    {
+     "day_index": 1,
+     "exercises": [],
+     "id": 9,
+     "kind": "hiit",
+     "minutes": 20,
+     "title": "HIIT · Лесенка"
+    },
+    {
+     "day_index": 2,
+     "exercises": [],
+     "id": 10,
+     "kind": "hiit",
+     "minutes": 20,
+     "title": "HIIT · Круговая"
+    }
+   ],
+   "description": "Короткие интервальные тренировки без инвентаря — 20 минут, три раза в неделю.",
+   "enrolled": false,
+   "icon": "heart",
+   "level": "Средний",
+   "minutes": 20,
+   "per_week": 3,
+   "slug": "hiit-home",
+   "title": "HIIT дома",
+   "weeks": 4
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/exercises?q=%D0%B6%D0%B8%D0%BC",
+  "response": [
+   {
+    "equipment": "dumbbell",
+    "id": 8,
+    "muscle": "chest",
+    "name": "Жим гантелей на наклонной",
+    "slug": "incline-db-press"
+   },
+   {
+    "equipment": "barbell",
+    "id": 1,
+    "muscle": "chest",
+    "name": "Жим лёжа",
+    "slug": "bench-press"
+   },
+   {
+    "equipment": "machine",
+    "id": 13,
+    "muscle": "legs",
+    "name": "Жим ногами",
+    "slug": "leg-press"
+   },
+   {
+    "equipment": "barbell",
+    "id": 4,
+    "muscle": "shoulders",
+    "name": "Жим стоя",
+    "slug": "overhead-press"
+   }
+  ],
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/exercises?muscle=legs",
+  "response": [
+   {
+    "equipment": "dumbbell",
+    "id": 14,
+    "muscle": "legs",
+    "name": "Выпады с гантелями",
+    "slug": "lunges"
+   },
+   {
+    "equipment": "machine",
+    "id": 13,
+    "muscle": "legs",
+    "name": "Жим ногами",
+    "slug": "leg-press"
+   },
+   {
+    "equipment": "barbell",
+    "id": 2,
+    "muscle": "legs",
+    "name": "Присед со штангой",
+    "slug": "squat"
+   },
+   {
+    "equipment": "barbell",
+    "id": 12,
+    "muscle": "legs",
+    "name": "Румынская тяга",
+    "slug": "romanian-deadlift"
+   }
+  ],
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/progress?range=week",
+  "response": {
+   "achievements": [
+    {
+     "earned": true,
+     "icon": "flame",
+     "key": "streak_12",
+     "progress": 12.0,
+     "target": 12,
+     "title": "12 дней"
+    },
+    {
+     "earned": true,
+     "icon": "pulse",
+     "key": "run_100",
+     "progress": 100.0,
+     "target": 100,
+     "title": "100 км"
+    },
+    {
+     "earned": true,
+     "icon": "dumbbell",
+     "key": "workouts_50",
+     "progress": 50.0,
+     "target": 50,
+     "title": "50 трен."
+    },
+    {
+     "earned": true,
+     "icon": "bolt",
+     "key": "hiit_pro",
+     "progress": 10.0,
+     "target": 10,
+     "title": "HIIT-про"
+    },
+    {
+     "earned": false,
+     "icon": "trend",
+     "key": "weight_5",
+     "progress": 4.3,
+     "target": 5,
+     "title": "−5 кг"
+    },
+    {
+     "earned": false,
+     "icon": "heart",
+     "key": "marathon",
+     "progress": 8.4,
+     "target": 42.2,
+     "title": "Марафон"
+    }
+   ],
+   "calendar": {
+    "days": [
+     {
+      "count": 1,
+      "date": "2026-11-01"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-02"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-04"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-05"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-07"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-08"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-09"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-10"
+     },
+     {
+      "count": 2,
+      "date": "2026-11-11"
+     }
+    ],
+    "first_weekday": 6,
+    "month": "2026-11"
+   },
+   "range": "week",
+   "records": [
+    {
+     "delta": null,
+     "name": "Жим лёжа",
+     "value": "82,5 кг"
+    },
+    {
+     "delta": "+5",
+     "name": "Присед со штангой",
+     "value": "120 кг"
+    },
+    {
+     "delta": null,
+     "name": "Бег 5 км",
+     "value": "25:36"
+    }
+   ],
+   "strength_change_pct": 16,
+   "volume": {
+    "series": [
+     {
+      "label": "Пн",
+      "value": 16695
+     },
+     {
+      "label": "Вт",
+      "value": 0
+     },
+     {
+      "label": "Ср",
+      "value": 0
+     },
+     {
+      "label": "Чт",
+      "value": 0
+     },
+     {
+      "label": "Пт",
+      "value": 0
+     },
+     {
+      "label": "Сб",
+      "value": 0
+     },
+     {
+      "label": "Вс",
+      "value": 0
+     }
+    ],
+    "total": 16695
+   },
+   "weight": {
+    "change": -0.2,
+    "current": 78.4,
+    "series": [
+     {
+      "date": "2026-11-07",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-09",
+      "value": 78.5
+     },
+     {
+      "date": "2026-11-11",
+      "value": 78.4
+     },
+     {
+      "date": "2026-11-12",
+      "value": 78.4
+     }
+    ]
+   },
+   "workouts": 4
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/progress?range=month",
+  "response": {
+   "achievements": [
+    {
+     "earned": true,
+     "icon": "flame",
+     "key": "streak_12",
+     "progress": 12.0,
+     "target": 12,
+     "title": "12 дней"
+    },
+    {
+     "earned": true,
+     "icon": "pulse",
+     "key": "run_100",
+     "progress": 100.0,
+     "target": 100,
+     "title": "100 км"
+    },
+    {
+     "earned": true,
+     "icon": "dumbbell",
+     "key": "workouts_50",
+     "progress": 50.0,
+     "target": 50,
+     "title": "50 трен."
+    },
+    {
+     "earned": true,
+     "icon": "bolt",
+     "key": "hiit_pro",
+     "progress": 10.0,
+     "target": 10,
+     "title": "HIIT-про"
+    },
+    {
+     "earned": false,
+     "icon": "trend",
+     "key": "weight_5",
+     "progress": 4.3,
+     "target": 5,
+     "title": "−5 кг"
+    },
+    {
+     "earned": false,
+     "icon": "heart",
+     "key": "marathon",
+     "progress": 8.4,
+     "target": 42.2,
+     "title": "Марафон"
+    }
+   ],
+   "calendar": {
+    "days": [
+     {
+      "count": 1,
+      "date": "2026-11-01"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-02"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-04"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-05"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-07"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-08"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-09"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-10"
+     },
+     {
+      "count": 2,
+      "date": "2026-11-11"
+     }
+    ],
+    "first_weekday": 6,
+    "month": "2026-11"
+   },
+   "range": "month",
+   "records": [
+    {
+     "delta": null,
+     "name": "Жим лёжа",
+     "value": "82,5 кг"
+    },
+    {
+     "delta": "+5",
+     "name": "Присед со штангой",
+     "value": "120 кг"
+    },
+    {
+     "delta": "−0:51",
+     "name": "Бег 5 км",
+     "value": "25:36"
+    }
+   ],
+   "strength_change_pct": 16,
+   "volume": {
+    "series": [
+     {
+      "label": "1",
+      "value": 0
+     },
+     {
+      "label": "2–8",
+      "value": 25003
+     },
+     {
+      "label": "9–15",
+      "value": 16695
+     },
+     {
+      "label": "16–22",
+      "value": 0
+     },
+     {
+      "label": "23–29",
+      "value": 0
+     },
+     {
+      "label": "30",
+      "value": 0
+     }
+    ],
+    "total": 41698
+   },
+   "weight": {
+    "change": -0.9,
+    "current": 78.4,
+    "series": [
+     {
+      "date": "2026-10-14",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-16",
+      "value": 79.7
+     },
+     {
+      "date": "2026-10-18",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-20",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-22",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-24",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-26",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-28",
+      "value": 78.7
+     },
+     {
+      "date": "2026-10-30",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-03",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-05",
+      "value": 78.8
+     },
+     {
+      "date": "2026-11-07",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-09",
+      "value": 78.5
+     },
+     {
+      "date": "2026-11-11",
+      "value": 78.4
+     },
+     {
+      "date": "2026-11-12",
+      "value": 78.4
+     }
+    ]
+   },
+   "workouts": 10
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/progress?range=year",
+  "response": {
+   "achievements": [
+    {
+     "earned": true,
+     "icon": "flame",
+     "key": "streak_12",
+     "progress": 12.0,
+     "target": 12,
+     "title": "12 дней"
+    },
+    {
+     "earned": true,
+     "icon": "pulse",
+     "key": "run_100",
+     "progress": 100.0,
+     "target": 100,
+     "title": "100 км"
+    },
+    {
+     "earned": true,
+     "icon": "dumbbell",
+     "key": "workouts_50",
+     "progress": 50.0,
+     "target": 50,
+     "title": "50 трен."
+    },
+    {
+     "earned": true,
+     "icon": "bolt",
+     "key": "hiit_pro",
+     "progress": 10.0,
+     "target": 10,
+     "title": "HIIT-про"
+    },
+    {
+     "earned": false,
+     "icon": "trend",
+     "key": "weight_5",
+     "progress": 4.3,
+     "target": 5,
+     "title": "−5 кг"
+    },
+    {
+     "earned": false,
+     "icon": "heart",
+     "key": "marathon",
+     "progress": 8.4,
+     "target": 42.2,
+     "title": "Марафон"
+    }
+   ],
+   "calendar": {
+    "days": [
+     {
+      "count": 1,
+      "date": "2026-11-01"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-02"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-04"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-05"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-07"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-08"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-09"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-10"
+     },
+     {
+      "count": 2,
+      "date": "2026-11-11"
+     }
+    ],
+    "first_weekday": 6,
+    "month": "2026-11"
+   },
+   "range": "year",
+   "records": [
+    {
+     "delta": null,
+     "name": "Жим лёжа",
+     "value": "82,5 кг"
+    },
+    {
+     "delta": null,
+     "name": "Присед со штангой",
+     "value": "120 кг"
+    },
+    {
+     "delta": null,
+     "name": "Бег 5 км",
+     "value": "25:36"
+    }
+   ],
+   "strength_change_pct": 16,
+   "volume": {
+    "series": [
+     {
+      "label": "дек",
+      "value": 0
+     },
+     {
+      "label": "янв",
+      "value": 0
+     },
+     {
+      "label": "фев",
+      "value": 0
+     },
+     {
+      "label": "мар",
+      "value": 0
+     },
+     {
+      "label": "апр",
+      "value": 0
+     },
+     {
+      "label": "май",
+      "value": 0
+     },
+     {
+      "label": "июн",
+      "value": 0
+     },
+     {
+      "label": "июл",
+      "value": 34355
+     },
+     {
+      "label": "авг",
+      "value": 88218
+     },
+     {
+      "label": "сен",
+      "value": 84037
+     },
+     {
+      "label": "окт",
+      "value": 101990
+     },
+     {
+      "label": "ноя",
+      "value": 41698
+     }
+    ],
+    "total": 350298
+   },
+   "weight": {
+    "change": -4.3,
+    "current": 78.4,
+    "series": [
+     {
+      "date": "2026-07-20",
+      "value": 82.7
+     },
+     {
+      "date": "2026-07-22",
+      "value": 82.8
+     },
+     {
+      "date": "2026-07-24",
+      "value": 82.7
+     },
+     {
+      "date": "2026-07-26",
+      "value": 82.8
+     },
+     {
+      "date": "2026-07-28",
+      "value": 82.4
+     },
+     {
+      "date": "2026-07-30",
+      "value": 82.6
+     },
+     {
+      "date": "2026-08-01",
+      "value": 82.2
+     },
+     {
+      "date": "2026-08-03",
+      "value": 82.5
+     },
+     {
+      "date": "2026-08-05",
+      "value": 82.2
+     },
+     {
+      "date": "2026-08-07",
+      "value": 82.0
+     },
+     {
+      "date": "2026-08-09",
+      "value": 82.1
+     },
+     {
+      "date": "2026-08-11",
+      "value": 81.8
+     },
+     {
+      "date": "2026-08-13",
+      "value": 81.8
+     },
+     {
+      "date": "2026-08-15",
+      "value": 81.8
+     },
+     {
+      "date": "2026-08-17",
+      "value": 81.5
+     },
+     {
+      "date": "2026-08-19",
+      "value": 81.6
+     },
+     {
+      "date": "2026-08-21",
+      "value": 81.4
+     },
+     {
+      "date": "2026-08-23",
+      "value": 81.7
+     },
+     {
+      "date": "2026-08-25",
+      "value": 81.7
+     },
+     {
+      "date": "2026-08-27",
+      "value": 81.5
+     },
+     {
+      "date": "2026-08-29",
+      "value": 81.2
+     },
+     {
+      "date": "2026-08-31",
+      "value": 81.5
+     },
+     {
+      "date": "2026-09-02",
+      "value": 81.5
+     },
+     {
+      "date": "2026-09-04",
+      "value": 80.8
+     },
+     {
+      "date": "2026-09-06",
+      "value": 81.1
+     },
+     {
+      "date": "2026-09-08",
+      "value": 80.8
+     },
+     {
+      "date": "2026-09-10",
+      "value": 81.1
+     },
+     {
+      "date": "2026-09-12",
+      "value": 80.7
+     },
+     {
+      "date": "2026-09-14",
+      "value": 80.6
+     },
+     {
+      "date": "2026-09-16",
+      "value": 80.3
+     },
+     {
+      "date": "2026-09-18",
+      "value": 80.7
+     },
+     {
+      "date": "2026-09-20",
+      "value": 80.6
+     },
+     {
+      "date": "2026-09-22",
+      "value": 80.5
+     },
+     {
+      "date": "2026-09-24",
+      "value": 80.1
+     },
+     {
+      "date": "2026-09-26",
+      "value": 79.9
+     },
+     {
+      "date": "2026-09-28",
+      "value": 80.3
+     },
+     {
+      "date": "2026-09-30",
+      "value": 80.1
+     },
+     {
+      "date": "2026-10-02",
+      "value": 80.2
+     },
+     {
+      "date": "2026-10-04",
+      "value": 79.8
+     },
+     {
+      "date": "2026-10-06",
+      "value": 79.8
+     },
+     {
+      "date": "2026-10-08",
+      "value": 79.6
+     },
+     {
+      "date": "2026-10-10",
+      "value": 79.5
+     },
+     {
+      "date": "2026-10-12",
+      "value": 79.9
+     },
+     {
+      "date": "2026-10-14",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-16",
+      "value": 79.7
+     },
+     {
+      "date": "2026-10-18",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-20",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-22",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-24",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-26",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-28",
+      "value": 78.7
+     },
+     {
+      "date": "2026-10-30",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-03",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-05",
+      "value": 78.8
+     },
+     {
+      "date": "2026-11-07",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-09",
+      "value": 78.5
+     },
+     {
+      "date": "2026-11-11",
+      "value": 78.4
+     },
+     {
+      "date": "2026-11-12",
+      "value": 78.4
+     }
+    ]
+   },
+   "workouts": 74
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/coach",
+  "response": {
+   "coach": {
+    "name": "Тренер Forma",
+    "subtitle": "рекомендации по вашим данным"
+   },
+   "messages": [
+    {
+     "kind": "week",
+     "text": "На этой неделе осталось 2 тренировки из 4."
+    },
+    {
+     "exercise_id": 1,
+     "kind": "progression",
+     "text": "Жим лёжа: две тренировки подряд все подходы на 8 повторений — добавь 2,5 кг, до 85 кг.",
+     "to": 85.0
+    },
+    {
+     "exercise_id": 5,
+     "kind": "progression",
+     "text": "Тяга штанги в наклоне: две тренировки подряд все подходы на 10 повторений — добавь 2,5 кг, до 67,5 кг.",
+     "to": 67.5
+    },
+    {
+     "kind": "goal",
+     "text": "До цели месяца 10 тренировок — это примерно 3,9 в неделю."
+    },
+    {
+     "kind": "body",
+     "text": "Минус 0,9 кг за 30 дней — хороший темп. Держи белок не ниже 1,6 г на кг веса."
+    }
+   ]
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/nutrition/today",
+  "response": {
+   "carbs": {
+    "goal": 250,
+    "value": 180
+   },
+   "date": "2026-11-12",
+   "fat": {
+    "goal": 70,
+    "value": 52
+   },
+   "kcal": 1660,
+   "protein": {
+    "goal": 150,
+    "value": 118
+   }
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions?limit=5",
+  "response": {
+   "items": [
+    {
+     "date": "2026-11-11",
+     "distance_km": null,
+     "duration_min": 33,
+     "id": 74,
+     "kcal": 344,
+     "kind": "hiit",
+     "start_time": "19:38",
+     "title": "Кардио · Интервалы",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-11",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 73,
+     "kcal": 358,
+     "kind": "run",
+     "start_time": "07:05",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-10",
+     "distance_km": 5.6,
+     "duration_min": 30,
+     "id": 72,
+     "kcal": 385,
+     "kind": "run",
+     "start_time": "07:39",
+     "title": "Бег · 5,6 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-09",
+     "distance_km": null,
+     "duration_min": 50,
+     "id": 71,
+     "kcal": 329,
+     "kind": "strength",
+     "start_time": "18:45",
+     "title": "Ноги · Сила",
+     "volume_kg": 16695
+    },
+    {
+     "date": "2026-11-08",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 70,
+     "kcal": 360,
+     "kind": "run",
+     "start_time": "07:04",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    }
+   ],
+   "total": 74
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions?limit=3&offset=2",
+  "response": {
+   "items": [
+    {
+     "date": "2026-11-10",
+     "distance_km": 5.6,
+     "duration_min": 30,
+     "id": 72,
+     "kcal": 385,
+     "kind": "run",
+     "start_time": "07:39",
+     "title": "Бег · 5,6 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-09",
+     "distance_km": null,
+     "duration_min": 50,
+     "id": 71,
+     "kcal": 329,
+     "kind": "strength",
+     "start_time": "18:45",
+     "title": "Ноги · Сила",
+     "volume_kg": 16695
+    },
+    {
+     "date": "2026-11-08",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 70,
+     "kcal": 360,
+     "kind": "run",
+     "start_time": "07:04",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    }
+   ],
+   "total": 74
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions/active",
+  "response": null,
+  "status": 200
+ },
+ {
+  "body": {
+   "day_id": 3
+  },
+  "method": "POST",
+  "path": "/api/v1/sessions",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 0,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": false,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 612,
+       "position": 4,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 0
+  },
+  "status": 201
+ },
+ {
+  "body": {
+   "day_id": null
+  },
+  "method": "POST",
+  "path": "/api/v1/sessions",
+  "response": {
+   "detail": {
+    "message": "another workout is in progress",
+    "session_id": 75
+   }
+  },
+  "status": 409
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions/active",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 0,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": false,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 612,
+       "position": 4,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 0
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true,
+   "reps": 8,
+   "weight": 85
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/609",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 1,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 612,
+       "position": 4,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 680
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true,
+   "reps": 8,
+   "weight": 85
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/610",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 2,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 612,
+       "position": 4,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 1360
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true,
+   "reps": 8,
+   "weight": 85
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/611",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 3,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 612,
+       "position": 4,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 2040
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true,
+   "reps": 7
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/612",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 4,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 5,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 12,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 15,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 20,
+   "volume_kg": 2635
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "exercise_id": 1
+  },
+  "method": "POST",
+  "path": "/api/v1/sessions/75/sets",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 4,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 2635
+  },
+  "status": 201
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/613",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 5,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 3310
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/614",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 6,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 3985
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/615",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 7,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": false,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 4660
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/616",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 8,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 5335
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/617",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 9,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 5860
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/618",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 10,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": true,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": false,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 6385
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/619",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 11,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": true,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": true,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 6910
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "done": true
+  },
+  "method": "PATCH",
+  "path": "/api/v1/sessions/75/sets/999999",
+  "response": {
+   "detail": "set not found"
+  },
+  "status": 404
+ },
+ {
+  "body": {
+   "avg_hr": 138,
+   "duration_s": 2712,
+   "max_hr": 171
+  },
+  "method": "POST",
+  "path": "/api/v1/sessions/75/finish",
+  "response": {
+   "new_records": [
+    {
+     "exercise_id": 1,
+     "name": "Жим лёжа",
+     "previous": 82.5,
+     "weight": 85.0
+    },
+    {
+     "exercise_id": 5,
+     "name": "Тяга штанги в наклоне",
+     "previous": 65.0,
+     "weight": 67.5
+    },
+    {
+     "exercise_id": 4,
+     "name": "Жим стоя",
+     "previous": 50.0,
+     "weight": 52.5
+    }
+   ],
+   "session": {
+    "avg_hr": 138,
+    "date": "2026-11-12",
+    "distance_km": null,
+    "done_sets": 11,
+    "duration_s": 2712,
+    "exercises": [
+     {
+      "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+      "exercise_id": 1,
+      "muscle": "chest",
+      "name": "Жим лёжа",
+      "previous": "4×8 · 82,5 кг",
+      "rest_s": 150,
+      "sets": [
+       {
+        "done": true,
+        "id": 609,
+        "position": 1,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 85.0
+       },
+       {
+        "done": true,
+        "id": 610,
+        "position": 2,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 85.0
+       },
+       {
+        "done": true,
+        "id": 611,
+        "position": 3,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 85.0
+       },
+       {
+        "done": true,
+        "id": 612,
+        "position": 4,
+        "reps": 7,
+        "target_reps": 8,
+        "weight": 85.0
+       },
+       {
+        "done": false,
+        "id": 629,
+        "position": 5,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 85.0
+       }
+      ],
+      "suggestion": {
+       "action": "increase",
+       "from": 82.5,
+       "to": 85.0
+      },
+      "target_reps": 8
+     },
+     {
+      "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+      "exercise_id": 5,
+      "muscle": "back",
+      "name": "Тяга штанги в наклоне",
+      "previous": "4×10 · 65 кг",
+      "rest_s": 120,
+      "sets": [
+       {
+        "done": true,
+        "id": 613,
+        "position": 6,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 67.5
+       },
+       {
+        "done": true,
+        "id": 614,
+        "position": 7,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 67.5
+       },
+       {
+        "done": true,
+        "id": 615,
+        "position": 8,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 67.5
+       },
+       {
+        "done": true,
+        "id": 616,
+        "position": 9,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 67.5
+       }
+      ],
+      "suggestion": {
+       "action": "increase",
+       "from": 65.0,
+       "to": 67.5
+      },
+      "target_reps": 10
+     },
+     {
+      "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+      "exercise_id": 4,
+      "muscle": "shoulders",
+      "name": "Жим стоя",
+      "previous": "3×10 · 50 кг",
+      "rest_s": 120,
+      "sets": [
+       {
+        "done": true,
+        "id": 617,
+        "position": 10,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 52.5
+       },
+       {
+        "done": true,
+        "id": 618,
+        "position": 11,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 52.5
+       },
+       {
+        "done": true,
+        "id": 619,
+        "position": 12,
+        "reps": 10,
+        "target_reps": 10,
+        "weight": 52.5
+       }
+      ],
+      "suggestion": {
+       "action": "increase",
+       "from": 50.0,
+       "to": 52.5
+      },
+      "target_reps": 10
+     },
+     {
+      "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+      "exercise_id": 6,
+      "muscle": "back",
+      "name": "Подтягивания",
+      "previous": "3×8 · 0 кг",
+      "rest_s": 120,
+      "sets": [
+       {
+        "done": false,
+        "id": 620,
+        "position": 13,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 0.0
+       },
+       {
+        "done": false,
+        "id": 621,
+        "position": 14,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 0.0
+       },
+       {
+        "done": false,
+        "id": 622,
+        "position": 15,
+        "reps": 8,
+        "target_reps": 8,
+        "weight": 0.0
+       }
+      ],
+      "suggestion": null,
+      "target_reps": 8
+     },
+     {
+      "cue": "Локти прижаты, без читинга корпусом.",
+      "exercise_id": 9,
+      "muscle": "arms",
+      "name": "Подъём гантелей на бицепс",
+      "previous": "3×12 · 23 кг",
+      "rest_s": 60,
+      "sets": [
+       {
+        "done": false,
+        "id": 623,
+        "position": 16,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 25.5
+       },
+       {
+        "done": false,
+        "id": 624,
+        "position": 17,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 25.5
+       },
+       {
+        "done": false,
+        "id": 625,
+        "position": 18,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 25.5
+       }
+      ],
+      "suggestion": {
+       "action": "increase",
+       "from": 23.0,
+       "to": 25.5
+      },
+      "target_reps": 12
+     },
+     {
+      "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+      "exercise_id": 10,
+      "muscle": "arms",
+      "name": "Разгибания на блоке",
+      "previous": "3×12 · 30 кг",
+      "rest_s": 60,
+      "sets": [
+       {
+        "done": false,
+        "id": 626,
+        "position": 19,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 32.5
+       },
+       {
+        "done": false,
+        "id": 627,
+        "position": 20,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 32.5
+       },
+       {
+        "done": false,
+        "id": 628,
+        "position": 21,
+        "reps": 12,
+        "target_reps": 12,
+        "weight": 32.5
+       }
+      ],
+      "suggestion": {
+       "action": "increase",
+       "from": 30.0,
+       "to": 32.5
+      },
+      "target_reps": 12
+     }
+    ],
+    "id": 75,
+    "kcal": 295,
+    "kind": "strength",
+    "max_hr": 171,
+    "started_at": "2026-11-12T18:40:00",
+    "status": "done",
+    "title": "Верх тела · Сила",
+    "total_sets": 21,
+    "volume_kg": 6910
+   },
+   "summary": {
+    "date": "2026-11-12",
+    "distance_km": null,
+    "duration_min": 45,
+    "id": 75,
+    "kcal": 295,
+    "kind": "strength",
+    "start_time": "18:40",
+    "title": "Верх тела · Сила",
+    "volume_kg": 6910
+   },
+   "unlocked": []
+  },
+  "status": 200
+ },
+ {
+  "body": {},
+  "method": "POST",
+  "path": "/api/v1/sessions/75/finish",
+  "response": {
+   "detail": "workout already finished"
+  },
+  "status": 409
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/today",
+  "response": {
+   "coach_tip": "Румынская тяга: две тренировки подряд все подходы на 10 повторений — добавь 5 кг, до 100 кг.",
+   "date": "2026-11-12",
+   "month_goal": {
+    "days_left": 18,
+    "done": 11,
+    "goal": 20
+   },
+   "name": "Алекс",
+   "plan": {
+    "date": "2026-11-12",
+    "day_id": 3,
+    "exercises_count": 6,
+    "kind": "strength",
+    "minutes": 45,
+    "program_title": "Сила и рельеф",
+    "session_id": 75,
+    "status": "done",
+    "title": "Верх тела · Сила"
+   },
+   "rings": {
+    "exercise": {
+     "goal": 60,
+     "value": 38
+    },
+    "move": {
+     "goal": 750,
+     "value": 612
+    },
+    "steps": {
+     "goal": 10000,
+     "value": 9140
+    }
+   },
+   "streak": {
+    "best": 13,
+    "days": 13
+   },
+   "vitals": {
+    "resting_hr": 72,
+    "sleep_min": 444,
+    "water_goal": 2500,
+    "water_ml": 1600
+   }
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/week",
+  "response": {
+   "change_pct": 5,
+   "days": [
+    {
+     "active_kcal": 920,
+     "date": "2026-11-09",
+     "weekday": "Пн"
+    },
+    {
+     "active_kcal": 946,
+     "date": "2026-11-10",
+     "weekday": "Вт"
+    },
+    {
+     "active_kcal": 686,
+     "date": "2026-11-11",
+     "weekday": "Ср"
+    },
+    {
+     "active_kcal": 612,
+     "date": "2026-11-12",
+     "weekday": "Чт"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-13",
+     "weekday": "Пт"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-14",
+     "weekday": "Сб"
+    },
+    {
+     "active_kcal": 0,
+     "date": "2026-11-15",
+     "weekday": "Вс"
+    }
+   ],
+   "sessions": [
+    {
+     "date": "2026-11-12",
+     "distance_km": null,
+     "duration_min": 45,
+     "id": 75,
+     "kcal": 295,
+     "kind": "strength",
+     "start_time": "18:40",
+     "title": "Верх тела · Сила",
+     "volume_kg": 6910
+    },
+    {
+     "date": "2026-11-11",
+     "distance_km": null,
+     "duration_min": 33,
+     "id": 74,
+     "kcal": 344,
+     "kind": "hiit",
+     "start_time": "19:38",
+     "title": "Кардио · Интервалы",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-11",
+     "distance_km": 5.2,
+     "duration_min": 27,
+     "id": 73,
+     "kcal": 358,
+     "kind": "run",
+     "start_time": "07:05",
+     "title": "Бег · 5,2 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-10",
+     "distance_km": 5.6,
+     "duration_min": 30,
+     "id": 72,
+     "kcal": 385,
+     "kind": "run",
+     "start_time": "07:39",
+     "title": "Бег · 5,6 км",
+     "volume_kg": null
+    },
+    {
+     "date": "2026-11-09",
+     "distance_km": null,
+     "duration_min": 50,
+     "id": 71,
+     "kcal": 329,
+     "kind": "strength",
+     "start_time": "18:45",
+     "title": "Ноги · Сила",
+     "volume_kg": 16695
+    }
+   ],
+   "total_kcal": 3164
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/plan/week",
+  "response": {
+   "days": [
+    {
+     "date": "2026-11-09",
+     "weekday": "Пн",
+     "workout": {
+      "day_id": 1,
+      "exercises_count": 5,
+      "kind": "strength",
+      "minutes": 52,
+      "program_title": "Сила и рельеф",
+      "session_id": 71,
+      "status": "done",
+      "title": "Ноги · Сила"
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "weekday": "Вт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-11",
+     "weekday": "Ср",
+     "workout": {
+      "day_id": 2,
+      "exercises_count": 0,
+      "kind": "hiit",
+      "minutes": 30,
+      "program_title": "Сила и рельеф",
+      "session_id": 74,
+      "status": "done",
+      "title": "Кардио · Интервалы"
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "weekday": "Чт",
+     "workout": {
+      "day_id": 3,
+      "exercises_count": 6,
+      "kind": "strength",
+      "minutes": 45,
+      "program_title": "Сила и рельеф",
+      "session_id": 75,
+      "status": "done",
+      "title": "Верх тела · Сила"
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "weekday": "Пт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-14",
+     "weekday": "Сб",
+     "workout": {
+      "day_id": 4,
+      "exercises_count": 3,
+      "kind": "mobility",
+      "minutes": 25,
+      "program_title": "Сила и рельеф",
+      "session_id": null,
+      "status": "upcoming",
+      "title": "Кор и мобильность"
+     }
+    },
+    {
+     "date": "2026-11-15",
+     "weekday": "Вс",
+     "workout": null
+    }
+   ],
+   "program": {
+    "slug": "strength-tone",
+    "title": "Сила и рельеф",
+    "weeks": 8
+   },
+   "progress_pct": 34,
+   "week_no": 3
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/progress?range=month",
+  "response": {
+   "achievements": [
+    {
+     "earned": true,
+     "icon": "flame",
+     "key": "streak_12",
+     "progress": 12.0,
+     "target": 12,
+     "title": "12 дней"
+    },
+    {
+     "earned": true,
+     "icon": "pulse",
+     "key": "run_100",
+     "progress": 100.0,
+     "target": 100,
+     "title": "100 км"
+    },
+    {
+     "earned": true,
+     "icon": "dumbbell",
+     "key": "workouts_50",
+     "progress": 50.0,
+     "target": 50,
+     "title": "50 трен."
+    },
+    {
+     "earned": true,
+     "icon": "bolt",
+     "key": "hiit_pro",
+     "progress": 10.0,
+     "target": 10,
+     "title": "HIIT-про"
+    },
+    {
+     "earned": false,
+     "icon": "trend",
+     "key": "weight_5",
+     "progress": 4.3,
+     "target": 5,
+     "title": "−5 кг"
+    },
+    {
+     "earned": false,
+     "icon": "heart",
+     "key": "marathon",
+     "progress": 8.4,
+     "target": 42.2,
+     "title": "Марафон"
+    }
+   ],
+   "calendar": {
+    "days": [
+     {
+      "count": 1,
+      "date": "2026-11-01"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-02"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-04"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-05"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-07"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-08"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-09"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-10"
+     },
+     {
+      "count": 2,
+      "date": "2026-11-11"
+     },
+     {
+      "count": 1,
+      "date": "2026-11-12"
+     }
+    ],
+    "first_weekday": 6,
+    "month": "2026-11"
+   },
+   "range": "month",
+   "records": [
+    {
+     "delta": "+2,5",
+     "name": "Жим лёжа",
+     "value": "85 кг"
+    },
+    {
+     "delta": "+5",
+     "name": "Присед со штангой",
+     "value": "120 кг"
+    },
+    {
+     "delta": "−0:51",
+     "name": "Бег 5 км",
+     "value": "25:36"
+    }
+   ],
+   "strength_change_pct": 17,
+   "volume": {
+    "series": [
+     {
+      "label": "1",
+      "value": 0
+     },
+     {
+      "label": "2–8",
+      "value": 25003
+     },
+     {
+      "label": "9–15",
+      "value": 23605
+     },
+     {
+      "label": "16–22",
+      "value": 0
+     },
+     {
+      "label": "23–29",
+      "value": 0
+     },
+     {
+      "label": "30",
+      "value": 0
+     }
+    ],
+    "total": 48608
+   },
+   "weight": {
+    "change": -0.9,
+    "current": 78.4,
+    "series": [
+     {
+      "date": "2026-10-14",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-16",
+      "value": 79.7
+     },
+     {
+      "date": "2026-10-18",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-20",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-22",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-24",
+      "value": 79.1
+     },
+     {
+      "date": "2026-10-26",
+      "value": 79.3
+     },
+     {
+      "date": "2026-10-28",
+      "value": 78.7
+     },
+     {
+      "date": "2026-10-30",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-03",
+      "value": 79.0
+     },
+     {
+      "date": "2026-11-05",
+      "value": 78.8
+     },
+     {
+      "date": "2026-11-07",
+      "value": 78.6
+     },
+     {
+      "date": "2026-11-09",
+      "value": 78.5
+     },
+     {
+      "date": "2026-11-11",
+      "value": 78.4
+     },
+     {
+      "date": "2026-11-12",
+      "value": 78.4
+     }
+    ]
+   },
+   "workouts": 11
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/coach",
+  "response": {
+   "coach": {
+    "name": "Тренер Forma",
+    "subtitle": "рекомендации по вашим данным"
+   },
+   "messages": [
+    {
+     "kind": "week",
+     "text": "На этой неделе осталось 1 тренировка из 4."
+    },
+    {
+     "exercise_id": 12,
+     "kind": "progression",
+     "text": "Румынская тяга: две тренировки подряд все подходы на 10 повторений — добавь 5 кг, до 100 кг.",
+     "to": 100.0
+    },
+    {
+     "exercise_id": 14,
+     "kind": "progression",
+     "text": "Выпады с гантелями: две тренировки подряд все подходы на 10 повторений — добавь 5 кг, до 54 кг.",
+     "to": 54.0
+    },
+    {
+     "kind": "goal",
+     "text": "До цели месяца 9 тренировок — это примерно 3,5 в неделю."
+    },
+    {
+     "kind": "body",
+     "text": "Минус 0,9 кг за 30 дней — хороший темп. Держи белок не ниже 1,6 г на кг веса."
+    }
+   ]
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions/75",
+  "response": {
+   "avg_hr": 138,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 11,
+   "duration_s": 2712,
+   "exercises": [
+    {
+     "cue": "Лопатки сведены, гриф опускай к нижней части груди.",
+     "exercise_id": 1,
+     "muscle": "chest",
+     "name": "Жим лёжа",
+     "previous": "4×8 · 82,5 кг",
+     "rest_s": 150,
+     "sets": [
+      {
+       "done": true,
+       "id": 609,
+       "position": 1,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 610,
+       "position": 2,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 611,
+       "position": 3,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": true,
+       "id": 612,
+       "position": 4,
+       "reps": 7,
+       "target_reps": 8,
+       "weight": 85.0
+      },
+      {
+       "done": false,
+       "id": 629,
+       "position": 5,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 85.0
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 82.5,
+      "to": 85.0
+     },
+     "target_reps": 8
+    },
+    {
+     "cue": "Корпус почти параллельно полу, тянешь локтями к поясу.",
+     "exercise_id": 5,
+     "muscle": "back",
+     "name": "Тяга штанги в наклоне",
+     "previous": "4×10 · 65 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 613,
+       "position": 6,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 614,
+       "position": 7,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 615,
+       "position": 8,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      },
+      {
+       "done": true,
+       "id": 616,
+       "position": 9,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 67.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 65.0,
+      "to": 67.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Напряги ягодицы и пресс, гриф идёт по прямой над серединой стопы.",
+     "exercise_id": 4,
+     "muscle": "shoulders",
+     "name": "Жим стоя",
+     "previous": "3×10 · 50 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": true,
+       "id": 617,
+       "position": 10,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": true,
+       "id": 618,
+       "position": 11,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      },
+      {
+       "done": true,
+       "id": 619,
+       "position": 12,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 52.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 50.0,
+      "to": 52.5
+     },
+     "target_reps": 10
+    },
+    {
+     "cue": "Полная амплитуда: от прямых рук до подбородка над перекладиной.",
+     "exercise_id": 6,
+     "muscle": "back",
+     "name": "Подтягивания",
+     "previous": "3×8 · 0 кг",
+     "rest_s": 120,
+     "sets": [
+      {
+       "done": false,
+       "id": 620,
+       "position": 13,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 621,
+       "position": 14,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      },
+      {
+       "done": false,
+       "id": 622,
+       "position": 15,
+       "reps": 8,
+       "target_reps": 8,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": null,
+     "target_reps": 8
+    },
+    {
+     "cue": "Локти прижаты, без читинга корпусом.",
+     "exercise_id": 9,
+     "muscle": "arms",
+     "name": "Подъём гантелей на бицепс",
+     "previous": "3×12 · 23 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 623,
+       "position": 16,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 624,
+       "position": 17,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      },
+      {
+       "done": false,
+       "id": 625,
+       "position": 18,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 25.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 23.0,
+      "to": 25.5
+     },
+     "target_reps": 12
+    },
+    {
+     "cue": "Плечи неподвижны, полностью выпрямляй руки внизу.",
+     "exercise_id": 10,
+     "muscle": "arms",
+     "name": "Разгибания на блоке",
+     "previous": "3×12 · 30 кг",
+     "rest_s": 60,
+     "sets": [
+      {
+       "done": false,
+       "id": 626,
+       "position": 19,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 627,
+       "position": 20,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      },
+      {
+       "done": false,
+       "id": 628,
+       "position": 21,
+       "reps": 12,
+       "target_reps": 12,
+       "weight": 32.5
+      }
+     ],
+     "suggestion": {
+      "action": "increase",
+      "from": 30.0,
+      "to": 32.5
+     },
+     "target_reps": 12
+    }
+   ],
+   "id": 75,
+   "kcal": 295,
+   "kind": "strength",
+   "max_hr": 171,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "done",
+   "title": "Верх тела · Сила",
+   "total_sets": 21,
+   "volume_kg": 6910
+  },
+  "status": 200
+ },
+ {
+  "body": {},
+  "method": "POST",
+  "path": "/api/v1/sessions",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 0,
+   "duration_s": 0,
+   "exercises": [],
+   "id": 76,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Свободная тренировка",
+   "total_sets": 0,
+   "volume_kg": 0
+  },
+  "status": 201
+ },
+ {
+  "body": {
+   "exercise_id": 2
+  },
+  "method": "POST",
+  "path": "/api/v1/sessions/76/sets",
+  "response": {
+   "avg_hr": null,
+   "date": "2026-11-12",
+   "distance_km": null,
+   "done_sets": 0,
+   "duration_s": 0,
+   "exercises": [
+    {
+     "cue": "Колени по линии носков, спина нейтральная, глубина — бедро параллельно полу.",
+     "exercise_id": 2,
+     "muscle": "legs",
+     "name": "Присед со штангой",
+     "previous": "4×8 · 120 кг",
+     "rest_s": 90,
+     "sets": [
+      {
+       "done": false,
+       "id": 630,
+       "position": 1,
+       "reps": 10,
+       "target_reps": 10,
+       "weight": 0.0
+      }
+     ],
+     "suggestion": {
+      "action": "deload",
+      "from": 120.0,
+      "to": 107.5
+     },
+     "target_reps": 10
+    }
+   ],
+   "id": 76,
+   "kcal": 0,
+   "kind": "strength",
+   "max_hr": null,
+   "started_at": "2026-11-12T18:40:00",
+   "status": "active",
+   "title": "Свободная тренировка",
+   "total_sets": 1,
+   "volume_kg": 0
+  },
+  "status": 201
+ },
+ {
+  "body": null,
+  "method": "DELETE",
+  "path": "/api/v1/sessions/76",
+  "response": null,
+  "status": 204
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/sessions/active",
+  "response": null,
+  "status": 200
+ },
+ {
+  "body": {
+   "ml": 250
+  },
+  "method": "POST",
+  "path": "/api/v1/activity/water",
+  "response": {
+   "resting_hr": 72,
+   "sleep_min": 444,
+   "water_goal": 2500,
+   "water_ml": 1850
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "weight": 78.2
+  },
+  "method": "POST",
+  "path": "/api/v1/body/weight",
+  "response": {
+   "change": -1.1,
+   "current": 78.2,
+   "series": [
+    {
+     "date": "2026-10-14",
+     "value": 79.3
+    },
+    {
+     "date": "2026-10-16",
+     "value": 79.7
+    },
+    {
+     "date": "2026-10-18",
+     "value": 79.1
+    },
+    {
+     "date": "2026-10-20",
+     "value": 79.3
+    },
+    {
+     "date": "2026-10-22",
+     "value": 79.3
+    },
+    {
+     "date": "2026-10-24",
+     "value": 79.1
+    },
+    {
+     "date": "2026-10-26",
+     "value": 79.3
+    },
+    {
+     "date": "2026-10-28",
+     "value": 78.7
+    },
+    {
+     "date": "2026-10-30",
+     "value": 79.0
+    },
+    {
+     "date": "2026-11-01",
+     "value": 78.6
+    },
+    {
+     "date": "2026-11-03",
+     "value": 79.0
+    },
+    {
+     "date": "2026-11-05",
+     "value": 78.8
+    },
+    {
+     "date": "2026-11-07",
+     "value": 78.6
+    },
+    {
+     "date": "2026-11-09",
+     "value": 78.5
+    },
+    {
+     "date": "2026-11-11",
+     "value": 78.4
+    },
+    {
+     "date": "2026-11-12",
+     "value": 78.2
+    }
+   ]
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "carbs_g": 45,
+   "fat_g": 12,
+   "protein_g": 32
+  },
+  "method": "POST",
+  "path": "/api/v1/nutrition/today",
+  "response": {
+   "carbs": {
+    "goal": 250,
+    "value": 225
+   },
+   "date": "2026-11-12",
+   "fat": {
+    "goal": 70,
+    "value": 64
+   },
+   "kcal": 2076,
+   "protein": {
+    "goal": 150,
+    "value": 150
+   }
+  },
+  "status": 200
+ },
+ {
+  "body": {
+   "goals": {
+    "water_ml": 3000,
+    "workouts_month": 18
+   }
+  },
+  "method": "PATCH",
+  "path": "/api/v1/me",
+  "response": {
+   "email": "demo@forma.app",
+   "goals": {
+    "carbs_g": 250,
+    "exercise_min": 60,
+    "fat_g": 70,
+    "move_kcal": 750,
+    "protein_g": 150,
+    "steps": 10000,
+    "water_ml": 3000,
+    "workouts_month": 18
+   },
+   "id": 1,
+   "name": "Алекс Ким",
+   "tz": "Asia/Tashkent"
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/today",
+  "response": {
+   "coach_tip": "Румынская тяга: две тренировки подряд все подходы на 10 повторений — добавь 5 кг, до 100 кг.",
+   "date": "2026-11-12",
+   "month_goal": {
+    "days_left": 18,
+    "done": 11,
+    "goal": 18
+   },
+   "name": "Алекс",
+   "plan": {
+    "date": "2026-11-12",
+    "day_id": 3,
+    "exercises_count": 6,
+    "kind": "strength",
+    "minutes": 45,
+    "program_title": "Сила и рельеф",
+    "session_id": 75,
+    "status": "done",
+    "title": "Верх тела · Сила"
+   },
+   "rings": {
+    "exercise": {
+     "goal": 60,
+     "value": 38
+    },
+    "move": {
+     "goal": 750,
+     "value": 612
+    },
+    "steps": {
+     "goal": 10000,
+     "value": 9140
+    }
+   },
+   "streak": {
+    "best": 13,
+    "days": 13
+   },
+   "vitals": {
+    "resting_hr": 72,
+    "sleep_min": 444,
+    "water_goal": 3000,
+    "water_ml": 1850
+   }
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/programs/unknown",
+  "response": {
+   "detail": "program not found"
+  },
+  "status": 404
+ },
+ {
+  "body": null,
+  "method": "POST",
+  "path": "/api/v1/programs/couch-to-10k/enroll",
+  "response": {
+   "days": [
+    {
+     "date": "2026-11-09",
+     "weekday": "Пн",
+     "workout": null
+    },
+    {
+     "date": "2026-11-10",
+     "weekday": "Вт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-11",
+     "weekday": "Ср",
+     "workout": null
+    },
+    {
+     "date": "2026-11-12",
+     "weekday": "Чт",
+     "workout": {
+      "day_id": 5,
+      "exercises_count": 0,
+      "kind": "run",
+      "minutes": 30,
+      "program_title": "Бег с нуля до 10 км",
+      "session_id": null,
+      "status": "today",
+      "title": "Бег · Интервалы"
+     }
+    },
+    {
+     "date": "2026-11-13",
+     "weekday": "Пт",
+     "workout": null
+    },
+    {
+     "date": "2026-11-14",
+     "weekday": "Сб",
+     "workout": {
+      "day_id": 6,
+      "exercises_count": 0,
+      "kind": "run",
+      "minutes": 35,
+      "program_title": "Бег с нуля до 10 км",
+      "session_id": null,
+      "status": "upcoming",
+      "title": "Бег · Темп"
+     }
+    },
+    {
+     "date": "2026-11-15",
+     "weekday": "Вс",
+     "workout": null
+    }
+   ],
+   "program": {
+    "slug": "couch-to-10k",
+    "title": "Бег с нуля до 10 км",
+    "weeks": 6
+   },
+   "progress_pct": 0,
+   "week_no": 1
+  },
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/programs",
+  "response": [
+   {
+    "color": "magenta",
+    "description": "Четыре тренировки в неделю: ноги, интервалы, верх тела и кор. Вес растёт по правилу двойной прогрессии.",
+    "enrolled": false,
+    "icon": "dumbbell",
+    "level": "Средний",
+    "minutes": 45,
+    "per_week": 4,
+    "slug": "strength-tone",
+    "title": "Сила и рельеф",
+    "weeks": 8
+   },
+   {
+    "color": "cyan",
+    "description": "От чередования бега и ходьбы до 10 км без остановки за шесть недель.",
+    "enrolled": true,
+    "icon": "pulse",
+    "level": "Новичок",
+    "minutes": 30,
+    "per_week": 3,
+    "slug": "couch-to-10k",
+    "title": "Бег с нуля до 10 км",
+    "weeks": 6
+   },
+   {
+    "color": "pink",
+    "description": "Короткие интервальные тренировки без инвентаря — 20 минут, три раза в неделю.",
+    "enrolled": false,
+    "icon": "heart",
+    "level": "Средний",
+    "minutes": 20,
+    "per_week": 3,
+    "slug": "hiit-home",
+    "title": "HIIT дома",
+    "weeks": 4
+   },
+   {
+    "color": "violet",
+    "description": "Ежедневные 15 минут мобильности: спина, таз и плечи.",
+    "enrolled": false,
+    "icon": "moon",
+    "level": "Любой",
+    "minutes": 15,
+    "per_week": 7,
+    "slug": "yoga-stretch",
+    "title": "Йога и растяжка",
+    "weeks": 4
+   }
+  ],
+  "status": 200
+ },
+ {
+  "body": null,
+  "method": "GET",
+  "path": "/api/v1/coach",
+  "response": {
+   "coach": {
+    "name": "Тренер Forma",
+    "subtitle": "рекомендации по вашим данным"
+   },
+   "messages": [
+    {
+     "kind": "week",
+     "text": "На этой неделе осталось 2 тренировки из 2."
+    },
+    {
+     "kind": "goal",
+     "text": "До цели месяца 7 тренировок — это примерно 2,7 в неделю."
+    },
+    {
+     "kind": "body",
+     "text": "Минус 1,1 кг за 30 дней — хороший темп. Держи белок не ниже 1,6 г на кг веса."
+    }
+   ]
+  },
+  "status": 200
+ }
+]
