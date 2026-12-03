@@ -1,0 +1,28 @@
+# Backend + PostgreSQL. The app talks to it with EXPO_PUBLIC_API_URL=http://<your-ip>:8000
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: forma
+      POSTGRES_PASSWORD: forma
+      POSTGRES_DB: forma
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U forma"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: ./backend
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql+psycopg://forma:forma@db:5432/forma
+      SECRET_KEY: ${SECRET_KEY:-change-me-to-a-long-random-string-please}
+      APP_ENV: ${APP_ENV:-development}
+      SEED_DEMO: "1"
+      CORS_ORIGINS: http://localhost:8081,http://localhost:19006
+    ports: ["8000:8000"]
+
+volumes:
+  pgdata:

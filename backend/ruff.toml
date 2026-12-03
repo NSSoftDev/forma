@@ -1,0 +1,14 @@
+line-length = 140
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]   # FastAPI's Depends() in defaults is idiomatic
+
+[format]
+quote-style = "single"
+
+[lint.per-file-ignores]
+# user-facing Russian copy and seed tables read better unwrapped
+"app/core/insights.py" = ["E501"]
+"app/seed.py" = ["E501"]
