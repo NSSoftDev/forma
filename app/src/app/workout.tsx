@@ -306,7 +306,7 @@ function Summary({ report }: { report: FinishReport }) {
         <T size={14} color={C.muted}>{s.title}</T>
       </View>
       <View style={{ flexDirection: 'row', gap: 10 }}>
-        {[['clock', `${s.duration_min} мин`, 'время'], ['flame', `${num(s.kcal)}`, 'ккал'], ['dumbbell', s.volume_kg !== null ? num(s.volume_kg) : '—', 'объём, кг']].map(([icon, v, l]) => (
+        {[['clock', clock(report.session.duration_s), 'время'], ['flame', `${num(s.kcal)}`, 'ккал'], ['dumbbell', s.volume_kg !== null ? num(s.volume_kg) : '—', 'объём, кг']].map(([icon, v, l]) => (
           <Card key={l} style={{ flex: 1, alignItems: 'center', padding: 14 }}>
             <Icon name={icon} size={18} color={C.pink} />
             <T w="bold" size={20} style={{ marginTop: 8 }}>{v}</T>
